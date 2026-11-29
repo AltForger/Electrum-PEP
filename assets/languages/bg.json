@@ -41,7 +41,6 @@
   "About Qt": "Относно Qt",
   "Pepecoin {network} address": "Pepecoin {network} адрес",
   "Recipient": "Плащане към",
-  "Amount": "Сума",
   "Max": "Макс",
   "Pay…": "Плати…",
   "Clear": "Изчистване",
@@ -73,7 +72,6 @@
   "Change": "Ресто",
   "Retry broadcast": "Повторен опит за излъчване",
   "Payment": "Плащане",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Мрежа: Pepecoin {network}\nПолучател: {address}\nСума: {amount} PEP\nТакса: {fee} PEP",
   "Confirm payment": "Потвърдете плащането",
   "Checking inputs and fee…": "Проверка на входове и такса...",
   "Complete the previous payment first.": "Първо извършете предишното плащане.",
@@ -88,7 +86,6 @@
   "Sign…": "Подпис…",
   "Save for the next cosigner": "Запазете за следващия съподписвач",
   "Broadcast the signed transaction?": "Излъчване на подписаната транзакция?",
-  "\nFee: {fee} PEP": "\nТакса: {fee} PEP",
   "Signing transaction…": "Подписване на транзакция...",
   "Transaction broadcast": "Излъчване на транзакция",
   "Broadcasting transaction to PEP {network}…": "Излъчване на транзакция към PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Сървърът върна данни за друг акаунт.",
   "The address returned by the server does not match the wallet address.": "Адресът, върнат от сървъра, не съвпада с адреса на портфейла.",
   "The transaction history belongs to a different account.": "Историята на транзакциите принадлежи на друга сметка.",
-  "The minimum amount is 0.01 PEP.": "Минималната сума е 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Недостатъчен потвърден PEP за покриване на сумата и таксата.",
   "The previous transaction failed verification.": "Проверката на предишната транзакция е неуспешна.",
   "The input amount or owner does not match.": "Въведената сума или собственик не съвпадат.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Адресът на устройството не съвпада с експортирания ключ.",
   "The connected Ledger belongs to another wallet.": "Свързаният Ledger принадлежи на друг портфейл.",
   "New version: {version}": "Нова версия: {version}",
-  "Frozen": "Замразено"
+  "Frozen": "Замразено",
+  "Add recipient": "Добавяне на получател",
+  "Remove recipient": "Премахване на получател",
+  "Enter between 1 and 100 recipients.": "Въведете между 1 и 100 получатели."
 }

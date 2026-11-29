@@ -41,7 +41,6 @@
   "About Qt": "Tentang Qt",
   "Pepecoin {network} address": "Alamat Pepecoin {network}",
   "Recipient": "Bayar ke",
-  "Amount": "Jumlah",
   "Max": "Maksimal",
   "Pay…": "Bayar…",
   "Clear": "Hapus",
@@ -73,7 +72,6 @@
   "Change": "Perubahan",
   "Retry broadcast": "Coba lagi siaran",
   "Payment": "Pembayaran",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Jaringan: Pepecoin {network}\nPenerima: {address}\nJumlah: {amount} PEP\nBiaya: {fee} PEP",
   "Confirm payment": "Konfirmasi pembayaran",
   "Checking inputs and fee…": "Memeriksa input dan biaya…",
   "Complete the previous payment first.": "Selesaikan pembayaran sebelumnya terlebih dahulu.",
@@ -88,7 +86,6 @@
   "Sign…": "Tanda Tangani…",
   "Save for the next cosigner": "Simpan untuk pengirim berikutnya",
   "Broadcast the signed transaction?": "Menyiarkan transaksi yang ditandatangani?",
-  "\nFee: {fee} PEP": "\nBiaya: {fee} PEP",
   "Signing transaction…": "Transaksi sedang ditandatangani...",
   "Transaction broadcast": "Siaran transaksi",
   "Broadcasting transaction to PEP {network}…": "Transaksi penyiaran ke PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Server mengembalikan data untuk akun lain.",
   "The address returned by the server does not match the wallet address.": "Alamat yang dikembalikan oleh server tidak cocok dengan alamat dompet.",
   "The transaction history belongs to a different account.": "Riwayat transaksi milik akun yang berbeda.",
-  "The minimum amount is 0.01 PEP.": "Jumlah minimumnya adalah 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP yang dikonfirmasi tidak mencukupi untuk menutupi jumlah dan biaya.",
   "The previous transaction failed verification.": "Transaksi sebelumnya gagal verifikasi.",
   "The input amount or owner does not match.": "Jumlah atau pemilik yang diinput tidak cocok.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Alamat perangkat tidak cocok dengan kunci yang diekspor.",
   "The connected Ledger belongs to another wallet.": "Ledger yang terhubung milik dompet lain.",
   "New version: {version}": "Versi baru: {version}",
-  "Frozen": "Dibekukan"
+  "Frozen": "Dibekukan",
+  "Add recipient": "Tambah penerima",
+  "Remove recipient": "Hapus penerima",
+  "Enter between 1 and 100 recipients.": "Masukkan 1 hingga 100 penerima."
 }

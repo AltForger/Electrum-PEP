@@ -41,7 +41,6 @@
   "About Qt": "Um Qt",
   "Pepecoin {network} address": "Pepecoin {network} heimilisfang",
   "Recipient": "Viðtakandi",
-  "Amount": "Upphæð",
   "Max": "Hámark",
   "Pay…": "Borgaðu...",
   "Clear": "Bjartur",
@@ -73,7 +72,6 @@
   "Change": "Breyting",
   "Retry broadcast": "Reyndu að senda út aftur",
   "Payment": "Greiðsla",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Net: Pepecoin {network}\nViðtakandi: {address}\nUpphæð: {amount} PEP\nGjald: {fee} PEP",
   "Confirm payment": "Staðfesta greiðslu",
   "Checking inputs and fee…": "Athugar aðföng og gjald...",
   "Complete the previous payment first.": "Ljúktu við fyrri greiðslu fyrst.",
@@ -88,7 +86,6 @@
   "Sign…": "Skrifaðu undir…",
   "Save for the next cosigner": "Geymdu fyrir næsta meðritara",
   "Broadcast the signed transaction?": "Senda undirritaða færsluna út?",
-  "\nFee: {fee} PEP": "\nGjald: {fee} PEP",
   "Signing transaction…": "Undirritar færslu...",
   "Transaction broadcast": "Viðskiptaútvarp",
   "Broadcasting transaction to PEP {network}…": "Útsendingarfærslur til PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Miðlarinn skilaði gögnum fyrir annan reikning.",
   "The address returned by the server does not match the wallet address.": "Heimilisfangið sem þjónninn skilar passar ekki við heimilisfang veskisins.",
   "The transaction history belongs to a different account.": "Færslusagan tilheyrir öðrum reikningi.",
-  "The minimum amount is 0.01 PEP.": "Lágmarksupphæð er 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Ófullnægjandi staðfest PEP til að standa straum af upphæð og gjaldi.",
   "The previous transaction failed verification.": "Fyrri færslu mistókst í sannprófun.",
   "The input amount or owner does not match.": "Inntaksupphæð eða eigandi passar ekki.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Heimilisfang tækisins passar ekki við útflutta lykilinn.",
   "The connected Ledger belongs to another wallet.": "Tengda Ledger tilheyrir öðru veski.",
   "New version: {version}": "Ný útgáfa: {version}",
-  "Frozen": "Fryst"
+  "Frozen": "Fryst",
+  "Add recipient": "Bæta við viðtakanda",
+  "Remove recipient": "Fjarlægja viðtakanda",
+  "Enter between 1 and 100 recipients.": "Sláðu inn 1 til 100 viðtakendur."
 }

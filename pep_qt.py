@@ -20,7 +20,7 @@ import qrcode
 from PyQt6 import QtCore, QtGui, QtWidgets as W
 from PyQt6.QtCore import Qt
 from desktop_wallet import (COIN, Wallet, broadcast, coins, destination_script, discover,
-                            estimated_fee, parse_amount, prepare, seen)
+                            estimated_fee, parse_amount, prepare_many, seen, validate_recipients, MAX_RECIPIENTS)
 from qt_wallet_dialogs import DIALOG_FLAGS, TITLE_BAR, PEP_LOGO, VERSION, NetworkDialog, WalletWizard, about, icon, info_table, preferences, show_startup_notice
 from mainnet_electrum import SERVERS, WalletConnection, server_endpoint
 from pep_wallet import NETWORKS
@@ -204,11 +204,20 @@ class MainWindow(W.QMainWindow):
         page = W.QWidget()
         box = W.QVBoxLayout(page)
         form = W.QFormLayout()
-        self.payto, self.description, self.amount = W.QLineEdit(), W.QLineEdit(), W.QLineEdit()
-        self.payto.setPlaceholderText(tr("Pepecoin {network} address").format(network=self.wallet.network))
-        form.addRow(tr("Recipient"), self.payto)
+        self.description = W.QLineEdit()
+        self.recipients = W.QTableWidget(0, 2)
+        self.recipients.setHorizontalHeaderLabels([tr("Recipient"), tr("Amount (PEP)")])
+        self.recipients.horizontalHeader().setSectionResizeMode(0, W.QHeaderView.ResizeMode.Stretch)
+        self.recipients.setColumnWidth(1, 170)
+        self.recipients.setMinimumHeight(110)
+        box.addWidget(self.recipients, 1)
+        self.add_recipient_button = button(tr("Add recipient"), self.add_recipient)
+        self.remove_recipient_button = button(tr("Remove recipient"), self.remove_recipient)
+        self.max_button = button(tr("Max"), self.maximum)
+        self.send_total = W.QLabel()
+        box.addLayout(row(self.add_recipient_button, self.remove_recipient_button, self.max_button, self.send_total))
+        self.add_recipient()
         form.addRow(tr("Description"), self.description)
-        form.addRow(tr("Amount"), row(self.amount, W.QLabel("PEP"), button(tr("Max"), self.maximum)))
         box.addLayout(form)
         self.pay_button = button(tr("Pay…"), self.pay)
         box.addLayout(row(button(tr("Clear"), self.clear_send), button(tr("Save"), self.save_draft), self.pay_button, right=True))
@@ -219,6 +228,45 @@ class MainWindow(W.QMainWindow):
         self.drafts.customContextMenuRequested.connect(self.draft_menu)
         box.addWidget(self.drafts, 1)
         return page
+
+    def add_recipient(self, address="", amount=""):
+        index = self.recipients.rowCount()
+        if index >= MAX_RECIPIENTS:
+            return
+        self.recipients.insertRow(index)
+        addr, value = W.QLineEdit(address), W.QLineEdit(amount)
+        addr.setPlaceholderText(tr("Pepecoin {network} address").format(network=self.wallet.network))
+        value.setPlaceholderText("PEP")
+        self.recipients.setCellWidget(index, 0, addr)
+        self.recipients.setCellWidget(index, 1, value)
+        self.recipients.setCurrentCell(index, 0)
+        value.textChanged.connect(self.update_send_total)
+        self.update_recipient_controls()
+        addr.setFocus()
+
+    def update_recipient_controls(self):
+        count = self.recipients.rowCount()
+        self.payto = self.recipients.cellWidget(0, 0)
+        self.amount = self.recipients.cellWidget(0, 1)
+        self.max_button.setEnabled(count == 1)
+        self.add_recipient_button.setEnabled(count < MAX_RECIPIENTS)
+        self.remove_recipient_button.setEnabled(count > 1)
+        self.update_send_total()
+
+    def remove_recipient(self):
+        index = self.recipients.currentRow()
+        if self.recipients.rowCount() > 1 and index >= 0:
+            self.recipients.removeRow(index)
+            self.update_recipient_controls()
+
+    def update_send_total(self):
+        try:
+            total = sum(parse_amount(self.recipients.cellWidget(i, 1).text())
+                        for i in range(self.recipients.rowCount()))
+            value = coins(total)
+        except ValueError:
+            value = "—"
+        self.send_total.setText(tr("Amount (PEP)") + ": " + value)
 
     def receive_page(self):
         page = W.QWidget()
@@ -446,34 +494,67 @@ class MainWindow(W.QMainWindow):
             self.statusBar().showMessage(str(exc), 5000)
 
     def maximum(self):
-        if self.snapshot:
+        if self.snapshot and self.recipients.rowCount() == 1:
             utxos = self.wallet.spendable_coins(self.snapshot)
             self.amount.setText(coins(max(0, sum(c.value for c in utxos) - estimated_fee(len(utxos), self.rate(), self.wallet.keys.input_bytes()))))
 
     def clear_send(self):
-        for box in (self.payto, self.description, self.amount):
-            box.clear()
+        self.recipients.setRowCount(0)
+        self.add_recipient()
+        self.description.clear()
 
     def pay_to(self, addr):
         self.tabs.setCurrentIndex(self.pages["send"])
-        self.payto.setText(addr)
-        self.amount.setFocus()
+        index = max(0, self.recipients.currentRow())
+        self.recipients.cellWidget(index, 0).setText(addr)
+        self.recipients.cellWidget(index, 1).setFocus()
 
     def send_fields(self):
-        addr = self.payto.text().strip()
-        destination_script(addr, self.wallet.network)
-        return addr, parse_amount(self.amount.text()), self.description.text().strip()
+        recipients = []
+        for index in range(self.recipients.rowCount()):
+            addr = self.recipients.cellWidget(index, 0).text().strip()
+            try:
+                amount = parse_amount(self.recipients.cellWidget(index, 1).text())
+            except ValueError as exc:
+                raise ValueError(f"{tr('Recipient')} {index + 1}: {exc}") from None
+            recipients.append((addr, amount))
+        return validate_recipients(recipients, self.wallet.network), self.description.text().strip()
+
+    def confirm_payment(self, plan, title):
+        dialog = W.QDialog(self, DIALOG_FLAGS)
+        dialog.setWindowTitle(title)
+        layout = W.QVBoxLayout(dialog)
+        listing = table([tr("Recipient"), tr("Amount (PEP)")], 0)
+        if "outputs" in plan:
+            layout.addWidget(W.QLabel(tr("All outputs, including change")))
+        recipients = plan.get("recipients", plan.get("outputs", [plan]))
+        for entry in recipients:
+            listing.addTopLevelItem(datum([entry["address"], coins(entry["amount"])]))
+        layout.addWidget(listing)
+        layout.addWidget(W.QLabel(tr("Amount (PEP)") + ": " + coins(sum(r["amount"] for r in recipients))))
+        layout.addWidget(W.QLabel(tr("Fee: {fee} PEP").format(fee=coins(plan["fee"]))))
+        if title == tr("Retry broadcast"):
+            txid = W.QLineEdit(plan["txid"])
+            txid.setReadOnly(True)
+            layout.addWidget(txid)
+        buttons = W.QDialogButtonBox(W.QDialogButtonBox.StandardButton.Yes | W.QDialogButtonBox.StandardButton.No)
+        buttons.accepted.connect(dialog.accept)
+        buttons.rejected.connect(dialog.reject)
+        buttons.button(W.QDialogButtonBox.StandardButton.No).setDefault(True)
+        layout.addWidget(buttons)
+        dialog.resize(680, 350)
+        return dialog.exec() == W.QDialog.DialogCode.Accepted
 
     def pay(self):
         if self.busy:
             return
         pending = self.wallet.document.get("pending")
         if pending:
-            if W.QMessageBox.question(self, tr("Retry broadcast"), f"{coins(pending['amount'])} PEP → {pending['address']}\nTXID: {pending['txid']}") == W.QMessageBox.StandardButton.Yes:
+            if self.confirm_payment(pending, tr("Retry broadcast")):
                 self.transmit(pending)
             return
         try:
-            addr, amount, desc = self.send_fields()
+            recipients, desc = self.send_fields()
         except ValueError as exc:
             W.QMessageBox.warning(self, tr("Payment"), str(exc))
             return
@@ -482,11 +563,10 @@ class MainWindow(W.QMainWindow):
             if "psbt" in plan:
                 self.review_psbt(PSBT.from_base64(plan["psbt"]), desc)
                 return
-            text = tr("Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP").format(network=self.wallet.network, address=addr, amount=coins(amount), fee=coins(plan['fee']))
-            if W.QMessageBox.question(self, tr("Confirm payment"), text) != W.QMessageBox.StandardButton.Yes:
+            if not self.confirm_payment(plan, tr("Confirm payment")):
                 return
             self.accept_payment(plan, desc)
-        self.run_job(tr("Checking inputs and fee…"), lambda: prepare(self.wallet, discover(self.wallet, run=self.connection.run), addr, amount, rate, run=self.connection.run), confirm)
+        self.run_job(tr("Checking inputs and fee…"), lambda: prepare_many(self.wallet, discover(self.wallet, run=self.connection.run), recipients, rate, run=self.connection.run), confirm)
 
     def accept_payment(self, plan, desc):
         document = self.wallet.document
@@ -540,8 +620,7 @@ class MainWindow(W.QMainWindow):
                 if path:
                     Path(path).write_bytes(PSBT.from_base64(plan["psbt"]).serialize())
                 return
-            if W.QMessageBox.question(self, tr("Broadcast the signed transaction?"),
-                                      "\n".join(lines)+tr("\nFee: {fee} PEP").format(fee=coins(fee))) == W.QMessageBox.StandardButton.Yes:
+            if self.confirm_payment(plan, tr("Broadcast the signed transaction?")):
                 self.accept_payment(plan,desc)
         self.run_job(tr("Signing transaction…"),lambda:pep_psbt.sign(self.wallet,p),ready)
 
@@ -559,11 +638,13 @@ class MainWindow(W.QMainWindow):
 
     def save_draft(self):
         try:
-            addr, amount, desc = self.send_fields()
+            recipients, desc = self.send_fields()
         except ValueError as e:
             W.QMessageBox.warning(self, tr("Draft"), str(e))
             return
-        draft = {"address": addr, "amount": amount, "description": desc}
+        draft = {"address": ", ".join(addr for addr, _ in recipients),
+                 "amount": sum(amount for _, amount in recipients), "description": desc,
+                 "recipients": [{"address": addr, "amount": amount} for addr, amount in recipients]}
         drafts = self.wallet.document.setdefault("drafts", [])
         if draft not in drafts:
             drafts.append(draft)
@@ -572,8 +653,9 @@ class MainWindow(W.QMainWindow):
 
     def load_draft(self, item):
         draft = item.data(0, Qt.ItemDataRole.UserRole)
-        self.payto.setText(draft["address"])
-        self.amount.setText(coins(draft["amount"]))
+        self.recipients.setRowCount(0)
+        for entry in draft.get("recipients", [draft]):
+            self.add_recipient(entry["address"], coins(entry["amount"]))
         self.description.setText(draft["description"])
 
     def draft_menu(self, pos):

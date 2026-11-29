@@ -41,7 +41,6 @@
   "About Qt": "Qt туралы",
   "Pepecoin {network} address": "Pepecoin {network} мекенжайы",
   "Recipient": "Алушы",
-  "Amount": "Сома",
   "Max": "Макс",
   "Pay…": "Төлеу…",
   "Clear": "Таза",
@@ -73,7 +72,6 @@
   "Change": "Өзгерту",
   "Retry broadcast": "Таратуды қайталап көріңіз",
   "Payment": "Төлем",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Желі: Pepecoin {network}\nАлушы: {address}\nСома: {amount} PEP\nТөлем: {fee} PEP",
   "Confirm payment": "Төлемді растау",
   "Checking inputs and fee…": "Кірістерді және комиссияны тексеру…",
   "Complete the previous payment first.": "Алдымен алдыңғы төлемді аяқтаңыз.",
@@ -88,7 +86,6 @@
   "Sign…": "Қол қою…",
   "Save for the next cosigner": "Келесі косингер үшін сақтаңыз",
   "Broadcast the signed transaction?": "Қол қойылған мәмілені трансляциялау?",
-  "\nFee: {fee} PEP": "\nТөлем: {fee} PEP",
   "Signing transaction…": "Мәмілеге қол қою…",
   "Transaction broadcast": "Мәміле трансляциясы",
   "Broadcasting transaction to PEP {network}…": "PEP {network} трансляциясы …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Сервер басқа тіркелгі үшін деректерді қайтарды.",
   "The address returned by the server does not match the wallet address.": "Сервер қайтарған мекенжай әмиян мекенжайына сәйкес келмейді.",
   "The transaction history belongs to a different account.": "Операциялар тарихы басқа шотқа жатады.",
-  "The minimum amount is 0.01 PEP.": "Ең аз сома – 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Сома мен комиссияны жабу үшін расталған PEP жеткіліксіз.",
   "The previous transaction failed verification.": "Алдыңғы транзакция тексерілмеді.",
   "The input amount or owner does not match.": "Енгізілген сома немесе иесі сәйкес келмейді.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Құрылғы мекенжайы экспортталған кілтке сәйкес келмейді.",
   "The connected Ledger belongs to another wallet.": "Қосылған Ledger басқа әмиянға тиесілі.",
   "New version: {version}": "Жаңа нұсқа: {version}",
-  "Frozen": "Мұздатылған"
+  "Frozen": "Мұздатылған",
+  "Add recipient": "Алушыны қосу",
+  "Remove recipient": "Алушыны жою",
+  "Enter between 1 and 100 recipients.": "1-ден 100-ге дейін алушы енгізіңіз."
 }

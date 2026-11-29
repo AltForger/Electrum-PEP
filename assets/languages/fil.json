@@ -41,7 +41,6 @@
   "About Qt": "Tungkol sa Qt",
   "Pepecoin {network} address": "Pepecoin {network} address",
   "Recipient": "Tatanggap",
-  "Amount": "Halaga",
   "Max": "Max",
   "Pay…": "Magbayad…",
   "Clear": "Malinaw",
@@ -73,7 +72,6 @@
   "Change": "Pagbabago",
   "Retry broadcast": "Subukang muli ang broadcast",
   "Payment": "Pagbabayad",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Network: Pepecoin {network}\nRecipient: {address}\nHalaga: {amount} PEP\nBayarin: {fee} PEP",
   "Confirm payment": "Kumpirmahin ang pagbabayad",
   "Checking inputs and fee…": "Sinusuri ang mga input at bayad...",
   "Complete the previous payment first.": "Kumpletuhin muna ang nakaraang pagbabayad.",
@@ -88,7 +86,6 @@
   "Sign…": "Lagdaan…",
   "Save for the next cosigner": "I-save para sa susunod na cosigner",
   "Broadcast the signed transaction?": "I-broadcast ang pinirmahang transaksyon?",
-  "\nFee: {fee} PEP": "\nBayad: {fee} PEP",
   "Signing transaction…": "Pagpirma ng transaksyon…",
   "Transaction broadcast": "Transaksyon broadcast",
   "Broadcasting transaction to PEP {network}…": "Transaksyon sa pagsasahimpapawid sa PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Nagbalik ang server ng data para sa isa pang account.",
   "The address returned by the server does not match the wallet address.": "Ang address na ibinalik ng server ay hindi tumutugma sa wallet address.",
   "The transaction history belongs to a different account.": "Ang history ng transaksyon ay kabilang sa ibang account.",
-  "The minimum amount is 0.01 PEP.": "Ang minimum na halaga ay 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Hindi sapat ang nakumpirmang PEP upang masakop ang halaga at bayad.",
   "The previous transaction failed verification.": "Nabigo ang nakaraang transaksyon sa pag-verify.",
   "The input amount or owner does not match.": "Hindi tumutugma ang halaga ng input o may-ari.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Hindi tumutugma ang address ng device sa na-export na key.",
   "The connected Ledger belongs to another wallet.": "Ang konektadong Ledger ay kabilang sa isa pang wallet.",
   "New version: {version}": "Bagong bersyon: {version}",
-  "Frozen": "Naka-freeze"
+  "Frozen": "Naka-freeze",
+  "Add recipient": "Magdagdag ng tatanggap",
+  "Remove recipient": "Alisin ang tatanggap",
+  "Enter between 1 and 100 recipients.": "Maglagay ng 1 hanggang 100 tatanggap."
 }

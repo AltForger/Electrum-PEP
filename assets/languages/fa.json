@@ -41,7 +41,6 @@
   "About Qt": "درباره Qt",
   "Pepecoin {network} address": "آدرس Pepecoin {network}",
   "Recipient": "گیرنده",
-  "Amount": "مقدار",
   "Max": "حداکثر",
   "Pay…": "پرداخت…",
   "Clear": "پاک‌کردن",
@@ -73,7 +72,6 @@
   "Change": "باقی‌مانده (change)",
   "Retry broadcast": "پخش مجدد را امتحان کنید",
   "Payment": "پرداخت",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "شبکه: Pepecoin {network}\nگیرنده: {address}\nمبلغ: {amount} PEP\nهزینه: {fee} PEP",
   "Confirm payment": "پرداخت را تایید کنید",
   "Checking inputs and fee…": "بررسی ورودی ها و هزینه…",
   "Complete the previous payment first.": "ابتدا پرداخت قبلی را تکمیل کنید.",
@@ -88,7 +86,6 @@
   "Sign…": "امضا…",
   "Save for the next cosigner": "برای ارسال کننده بعدی ذخیره کنید",
   "Broadcast the signed transaction?": "پخش معامله امضا شده؟",
-  "\nFee: {fee} PEP": "\nکارمزد: {fee} PEP",
   "Signing transaction…": "امضای معامله…",
   "Transaction broadcast": "پخش تراکنش",
   "Broadcasting transaction to PEP {network}…": "پخش تراکنش به PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "سرور داده ها را برای حساب دیگری برگرداند.",
   "The address returned by the server does not match the wallet address.": "آدرس بازگردانده شده توسط سرور با آدرس کیف پول مطابقت ندارد.",
   "The transaction history belongs to a different account.": "سابقه تراکنش متعلق به حساب دیگری است.",
-  "The minimum amount is 0.01 PEP.": "حداقل مقدار 0.01 PEP است.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP تأیید شده برای پوشش مبلغ و هزینه کافی نیست.",
   "The previous transaction failed verification.": "تراکنش قبلی تأیید نشد.",
   "The input amount or owner does not match.": "مقدار ورودی یا مالک مطابقت ندارد.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "آدرس دستگاه با کلید صادر شده مطابقت ندارد.",
   "The connected Ledger belongs to another wallet.": "Ledger متصل به کیف پول دیگری تعلق دارد.",
   "New version: {version}": "نسخهٔ جدید: {version}",
-  "Frozen": "مسدودشده"
+  "Frozen": "مسدودشده",
+  "Add recipient": "افزودن گیرنده",
+  "Remove recipient": "حذف گیرنده",
+  "Enter between 1 and 100 recipients.": "بین ۱ تا ۱۰۰ گیرنده وارد کنید."
 }

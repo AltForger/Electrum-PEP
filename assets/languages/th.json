@@ -41,7 +41,6 @@
   "About Qt": "เกี่ยวกับ Qt",
   "Pepecoin {network} address": "Pepecoin {network} ที่อยู่",
   "Recipient": "ผู้รับ",
-  "Amount": "จำนวนเงิน",
   "Max": "สูงสุด",
   "Pay…": "จ่าย...",
   "Clear": "เคลียร์",
@@ -73,7 +72,6 @@
   "Change": "เปลี่ยน",
   "Retry broadcast": "ลองออกอากาศอีกครั้ง",
   "Payment": "การชำระเงิน",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "เครือข่าย: Pepecoin {network}\nผู้รับ: {address}\nจำนวน: {amount} PEP\nค่าธรรมเนียม: {fee} PEP",
   "Confirm payment": "ยืนยันการชำระเงิน",
   "Checking inputs and fee…": "กำลังตรวจสอบอินพุตและค่าธรรมเนียม...",
   "Complete the previous payment first.": "ชำระเงินครั้งก่อนให้เสร็จสิ้นก่อน",
@@ -88,7 +86,6 @@
   "Sign…": "ป้าย…",
   "Save for the next cosigner": "บันทึกไว้สำหรับ cosigner คนถัดไป",
   "Broadcast the signed transaction?": "ออกอากาศธุรกรรมที่ลงนามแล้ว?",
-  "\nFee: {fee} PEP": "\nค่าธรรมเนียม: {fee} PEP",
   "Signing transaction…": "การลงนามในธุรกรรม...",
   "Transaction broadcast": "การออกอากาศธุรกรรม",
   "Broadcasting transaction to PEP {network}…": "กำลังออกอากาศรายการไปยัง PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "เซิร์ฟเวอร์ส่งคืนข้อมูลสำหรับบัญชีอื่น",
   "The address returned by the server does not match the wallet address.": "ที่อยู่ที่ส่งคืนโดยเซิร์ฟเวอร์ไม่ตรงกับที่อยู่กระเป๋าเงิน",
   "The transaction history belongs to a different account.": "ประวัติการทำธุรกรรมเป็นของบัญชีอื่น",
-  "The minimum amount is 0.01 PEP.": "จำนวนเงินขั้นต่ำคือ 0.01 PEP",
   "Insufficient confirmed PEP to cover the amount and fee.": "ยืนยันไม่เพียงพอ PEP ที่จะครอบคลุมจำนวนเงินและค่าธรรมเนียม",
   "The previous transaction failed verification.": "การทำธุรกรรมก่อนหน้านี้ล้มเหลวในการตรวจสอบ",
   "The input amount or owner does not match.": "จำนวนอินพุตหรือเจ้าของไม่ตรงกัน",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "ที่อยู่อุปกรณ์ไม่ตรงกับคีย์ที่ส่งออก",
   "The connected Ledger belongs to another wallet.": "Ledger ที่เชื่อมต่ออยู่นั้นเป็นของกระเป๋าเงินอื่น",
   "New version: {version}": "เวอร์ชันใหม่: {version}",
-  "Frozen": "ระงับการใช้"
+  "Frozen": "ระงับการใช้",
+  "Add recipient": "เพิ่มผู้รับ",
+  "Remove recipient": "ลบผู้รับ",
+  "Enter between 1 and 100 recipients.": "ระบุผู้รับตั้งแต่ 1 ถึง 100 ราย"
 }

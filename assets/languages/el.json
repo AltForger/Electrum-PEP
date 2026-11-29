@@ -41,7 +41,6 @@
   "About Qt": "Περί Qt",
   "Pepecoin {network} address": "Διεύθυνση Pepecoin {network}",
   "Recipient": "Πληρώστε στο",
-  "Amount": "Ποσό",
   "Max": "μέγ.",
   "Pay…": "Πληρωμή...",
   "Clear": "Εκκαθάριση",
@@ -73,7 +72,6 @@
   "Change": "Αλλαγή",
   "Retry broadcast": "Δοκιμάστε ξανά τη μετάδοση",
   "Payment": "Πληρωμή",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Δίκτυο: Pepecoin {network}\nΠαραλήπτης: {address}\nΠοσό: {amount} PEP\nΠρομήθεια: {fee} PEP",
   "Confirm payment": "Επιβεβαίωση πληρωμής",
   "Checking inputs and fee…": "Έλεγχος εισροών και χρέωσης…",
   "Complete the previous payment first.": "Ολοκληρώστε πρώτα την προηγούμενη πληρωμή.",
@@ -88,7 +86,6 @@
   "Sign…": "Υπογραφή…",
   "Save for the next cosigner": "Αποθηκεύστε για τον επόμενο συνυπογράφοντα",
   "Broadcast the signed transaction?": "Να μεταδοθεί η υπογεγραμμένη συναλλαγή;",
-  "\nFee: {fee} PEP": "\nΠαράβολο: {fee} PEP",
   "Signing transaction…": "Υπογραφή συναλλαγής...",
   "Transaction broadcast": "Μετάδοση συναλλαγής",
   "Broadcasting transaction to PEP {network}…": "Συναλλαγή μετάδοσης σε PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Ο διακομιστής επέστρεψε δεδομένα για άλλο λογαριασμό.",
   "The address returned by the server does not match the wallet address.": "Η διεύθυνση που επιστρέφεται από τον διακομιστή δεν ταιριάζει με τη διεύθυνση του πορτοφολιού.",
   "The transaction history belongs to a different account.": "Το ιστορικό συναλλαγών ανήκει σε διαφορετικό λογαριασμό.",
-  "The minimum amount is 0.01 PEP.": "Το ελάχιστο ποσό είναι 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Ανεπαρκές επιβεβαιωμένο PEP για την κάλυψη του ποσού και της χρέωσης.",
   "The previous transaction failed verification.": "Η επαλήθευση της προηγούμενης συναλλαγής απέτυχε.",
   "The input amount or owner does not match.": "Το ποσό εισόδου ή ο ιδιοκτήτης δεν ταιριάζει.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Η διεύθυνση της συσκευής δεν ταιριάζει με το εξαγόμενο κλειδί.",
   "The connected Ledger belongs to another wallet.": "Το συνδεδεμένο Ledger ανήκει σε άλλο πορτοφόλι.",
   "New version: {version}": "Νέα έκδοση: {version}",
-  "Frozen": "Παγωμένο"
+  "Frozen": "Παγωμένο",
+  "Add recipient": "Προσθήκη παραλήπτη",
+  "Remove recipient": "Αφαίρεση παραλήπτη",
+  "Enter between 1 and 100 recipients.": "Εισαγάγετε από 1 έως 100 παραλήπτες."
 }

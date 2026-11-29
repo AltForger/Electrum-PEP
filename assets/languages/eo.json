@@ -41,7 +41,6 @@
   "About Qt": "Pri Qt",
   "Pepecoin {network} address": "Pepecoin {network} adreso",
   "Recipient": "Ricevanto",
-  "Amount": "Sumo",
   "Max": "Maks",
   "Pay…": "Pagu...",
   "Clear": "Vakigi",
@@ -73,7 +72,6 @@
   "Change": "Ŝanĝo",
   "Retry broadcast": "Reprovu elsendon",
   "Payment": "Pago",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Reto: Pepecoin {network}\nRicevanto: {address}\nKvanto: {amount} PEP\nKotizo: {fee} PEP",
   "Confirm payment": "Konfirmu pagon",
   "Checking inputs and fee…": "Kontrolante enigojn kaj kotizon...",
   "Complete the previous payment first.": "Plenigu la antaŭan pagon unue.",
@@ -88,7 +86,6 @@
   "Sign…": "Subskribi...",
   "Save for the next cosigner": "Konservu por la sekva kunsignanto",
   "Broadcast the signed transaction?": "Elsendi la subskribitan transakcion?",
-  "\nFee: {fee} PEP": "\nKotizo: {fee} PEP",
   "Signing transaction…": "Subskribante transakcion...",
   "Transaction broadcast": "Transakcia elsendo",
   "Broadcasting transaction to PEP {network}…": "Dissendado de transakcio al PEP {network}...",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "La servilo resendis datumojn por alia konto.",
   "The address returned by the server does not match the wallet address.": "La adreso redonita de la servilo ne kongruas kun la monujo-adreso.",
   "The transaction history belongs to a different account.": "La transakcia historio apartenas al malsama konto.",
-  "The minimum amount is 0.01 PEP.": "La minimuma kvanto estas 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nesufiĉa konfirmita PEP por kovri la kvanton kaj kotizon.",
   "The previous transaction failed verification.": "La antaŭa transakcio malsukcesis konfirmon.",
   "The input amount or owner does not match.": "La eniga kvanto aŭ posedanto ne kongruas.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "La aparato-adreso ne kongruas kun la eksportita ŝlosilo.",
   "The connected Ledger belongs to another wallet.": "La konektita Ledger apartenas al alia monujo.",
   "New version: {version}": "Nova versio: {version}",
-  "Frozen": "Frostigita"
+  "Frozen": "Frostigita",
+  "Add recipient": "Aldoni ricevanton",
+  "Remove recipient": "Forigi ricevanton",
+  "Enter between 1 and 100 recipients.": "Enigu inter 1 kaj 100 ricevantojn."
 }

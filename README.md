@@ -25,7 +25,9 @@ Choose a standard wallet, a multisignature wallet, or import Pepecoin addresses 
 
 ![Wallet type selection in the setup wizard](docs/screenshots/wallet-setup.png)
 
-The Send tab includes the recipient, description and PEP amount, along with saved payment drafts.
+Since **0.5.6**, the Send tab can pay up to 100 recipients in one transaction. Enter an address and PEP amount in each row; use **Add recipient** and **Remove recipient** to edit the list. Every row must be valid. The wallet shows the combined amount and reviews every recipient and the fee before broadcasting. Duplicate addresses remain separate outputs. **Max** is available for a single recipient. Frozen outputs remain excluded.
+
+Payment drafts save the entire recipient list and description. Existing single-recipient drafts still open. Batch transactions also work with the existing PSBT signing flow; PSBT review lists all outputs, including change.
 
 ![Send tab in a demonstration wallet](docs/screenshots/send-pep.png)
 

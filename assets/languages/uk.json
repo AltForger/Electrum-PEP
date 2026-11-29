@@ -41,7 +41,6 @@
   "About Qt": "Про Qt",
   "Pepecoin {network} address": "Адреса Pepecoin {network}",
   "Recipient": "Одержувач",
-  "Amount": "Сума",
   "Max": "Найбільше",
   "Pay…": "Оплата…",
   "Clear": "Очистити",
@@ -73,7 +72,6 @@
   "Change": "Решта",
   "Retry broadcast": "Повторіть трансляцію",
   "Payment": "Оплата",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Мережа: Pepecoin {network}\nОдержувач: {address}\nСума: {amount} PEP\nПлата: {fee} PEP",
   "Confirm payment": "Підтвердити платіж",
   "Checking inputs and fee…": "Перевірка входів і комісії…",
   "Complete the previous payment first.": "Спочатку завершіть попередній платіж.",
@@ -88,7 +86,6 @@
   "Sign…": "Підписати…",
   "Save for the next cosigner": "Збережіть для наступного підписувача",
   "Broadcast the signed transaction?": "Транслювати підписану транзакцію?",
-  "\nFee: {fee} PEP": "\nПлата: {fee} PEP",
   "Signing transaction…": "Транзакція підписується...",
   "Transaction broadcast": "Трансляція транзакцій",
   "Broadcasting transaction to PEP {network}…": "Трансляція трансакції на PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Сервер повернув дані для іншого облікового запису.",
   "The address returned by the server does not match the wallet address.": "Адреса, яку повертає сервер, не збігається з адресою гаманця.",
   "The transaction history belongs to a different account.": "Історія транзакцій належить до іншого облікового запису.",
-  "The minimum amount is 0.01 PEP.": "Мінімальна сума 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Недостатньо підтверджених PEP для покриття суми та комісії.",
   "The previous transaction failed verification.": "Попередня транзакція не пройшла перевірку.",
   "The input amount or owner does not match.": "Введена сума або власник не збігаються.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Адреса пристрою не збігається з експортованим ключем.",
   "The connected Ledger belongs to another wallet.": "Підключений Ledger належить іншому гаманцю.",
   "New version: {version}": "Нова версія: {version}",
-  "Frozen": "Заморожено"
+  "Frozen": "Заморожено",
+  "Add recipient": "Додати отримувача",
+  "Remove recipient": "Видалити отримувача",
+  "Enter between 1 and 100 recipients.": "Укажіть від 1 до 100 отримувачів."
 }

@@ -41,7 +41,6 @@
   "About Qt": "Qt ගැන",
   "Pepecoin {network} address": "Pepecoin {network} ලිපිනය",
   "Recipient": "ගෙවන්න",
-  "Amount": "ප්රමාණය",
   "Max": "උපරිම",
   "Pay…": "ගෙවන්න…",
   "Clear": "පැහැදිලිව",
@@ -73,7 +72,6 @@
   "Change": "වෙනස් කරන්න",
   "Retry broadcast": "විකාශනය නැවත උත්සාහ කරන්න",
   "Payment": "ගෙවීම",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "ජාලය: Pepecoin {network}\nලබන්නා: {address}\nමුදල: {amount} PEP\nගාස්තු: {fee} PEP",
   "Confirm payment": "ගෙවීම තහවුරු කරන්න",
   "Checking inputs and fee…": "යෙදවුම් සහ ගාස්තු පරීක්ෂා කරමින්...",
   "Complete the previous payment first.": "කලින් ගෙවීම මුලින්ම සම්පූර්ණ කරන්න.",
@@ -88,7 +86,6 @@
   "Sign…": "අත්සන් කරන්න…",
   "Save for the next cosigner": "ඊළඟ cosigner සඳහා සුරකින්න",
   "Broadcast the signed transaction?": "අත්සන් කළ ගනුදෙනුව විකාශනය කරන්න?",
-  "\nFee: {fee} PEP": "\nගාස්තුව: {fee} PEP",
   "Signing transaction…": "ගනුදෙනුව අත්සන් කරමින්...",
   "Transaction broadcast": "ගනුදෙනු විකාශනය",
   "Broadcasting transaction to PEP {network}…": "PEP {network} වෙත ගනුදෙනුව විකාශනය කරමින් …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "සේවාදායකය වෙනත් ගිණුමක් සඳහා දත්ත ලබා දුන්නේය.",
   "The address returned by the server does not match the wallet address.": "සේවාදායකය විසින් ආපසු ලබා දෙන ලිපිනය මුදල් පසුම්බි ලිපිනයට නොගැලපේ.",
   "The transaction history belongs to a different account.": "ගනුදෙනු ඉතිහාසය වෙනත් ගිණුමකට අයත් වේ.",
-  "The minimum amount is 0.01 PEP.": "අවම මුදල 0.01 PEP වේ.",
   "Insufficient confirmed PEP to cover the amount and fee.": "මුදල සහ ගාස්තුව ආවරණය කිරීම සඳහා තහවුරු කරන ලද PEP ප්රමාණවත් නොවේ.",
   "The previous transaction failed verification.": "පෙර ගනුදෙනුව සත්‍යාපනය අසාර්ථක විය.",
   "The input amount or owner does not match.": "ආදාන මුදල හෝ හිමිකරු නොගැලපේ.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "උපාංග ලිපිනය අපනයනය කළ යතුරට නොගැලපේ.",
   "The connected Ledger belongs to another wallet.": "සම්බන්ධිත Ledger වෙනත් මුදල් පසුම්බියකට අයත් වේ.",
   "New version: {version}": "නව අනුවාදය: {version}",
-  "Frozen": "අගුළු දමා ඇත"
+  "Frozen": "අගුළු දමා ඇත",
+  "Add recipient": "ලබන්නෙකු එක් කරන්න",
+  "Remove recipient": "ලබන්නා ඉවත් කරන්න",
+  "Enter between 1 and 100 recipients.": "ලබන්නන් 1 සිට 100 දක්වා ඇතුළත් කරන්න."
 }

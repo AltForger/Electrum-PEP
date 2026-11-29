@@ -252,21 +252,49 @@ def discover(wallet, *, history=False, run=None):
                     addresses, transactions)
 
 
-def estimated_fee(input_count, rate, input_size=149):
-    return ((10 + input_size * input_count + 68) * rate + 999) // 1000
+MAX_RECIPIENTS = 100
+
+
+def estimated_fee(input_count, rate, input_size=149, output_count=2):
+    # P2PKH is the larger of the two supported output scripts. Include the
+    # CompactSize expansion for transactions with many inputs or outputs.
+    overhead = 10 + (2 if input_count >= 253 else 0) + (2 if output_count >= 253 else 0)
+    return ((overhead + input_size * input_count + 34 * output_count) * rate + 999) // 1000
+
+
+def validate_recipients(recipients, network):
+    recipients = list(recipients)
+    if not 1 <= len(recipients) <= MAX_RECIPIENTS:
+        raise ValueError(tr("Enter between 1 and 100 recipients."))
+    for index, (address, amount) in enumerate(recipients, 1):
+        try:
+            destination_script(address, network)
+            if type(amount) is not int or amount < DUST or amount >= 10**11 * COIN:
+                raise ValueError(tr("Enter at least 0.01 PEP with up to 8 decimal places."))
+        except ValueError as exc:
+            raise ValueError(f"{tr('Recipient')} {index}: {exc}") from None
+    if sum(amount for _, amount in recipients) >= 10**11 * COIN:
+        raise ValueError(tr("Enter at least 0.01 PEP with up to 8 decimal places."))
+    return recipients
 
 
 def prepare(wallet, snapshot, destination, amount, fee_rate=COIN // 100, *, run=None):
-    script = destination_script(destination, wallet.network)
-    if amount < DUST:
-        raise ValueError(tr("The minimum amount is 0.01 PEP."))
+    return prepare_many(wallet, snapshot, [(destination, amount)], fee_rate, run=run)
+
+
+def prepare_many(wallet, snapshot, recipients, fee_rate=COIN // 100, *, run=None):
+    recipients = validate_recipients(recipients, wallet.network)
+    amount = sum(value for _, value in recipients)
+    if type(fee_rate) is not int or fee_rate <= 0:
+        raise ValueError(tr("Fee: {fee} PEP").format(fee=fee_rate))
     selected = []
     total = 0
     for coin in sorted(wallet.spendable_coins(snapshot), key=lambda u: u.value, reverse=True):
         selected.append(coin)
         total += coin.value
         # Core's recommended 0.01 PEP/kB, using a conservative P2PKH size.
-        fee = estimated_fee(len(selected), fee_rate, wallet.keys.input_bytes() if wallet.keys else 149)
+        fee = estimated_fee(len(selected), fee_rate, wallet.keys.input_bytes() if wallet.keys else 149,
+                            len(recipients) + 1)
         if total >= amount + fee:
             break
     else:
@@ -299,9 +327,10 @@ def prepare(wallet, snapshot, destination, amount, fee_rate=COIN // 100, *, run=
     change = total - amount - fee
     if wallet.advanced:
         from pep_psbt import proposal
-        return proposal(wallet, selected, parents, destination, amount,
+        return proposal(wallet, selected, parents, recipients,
                         change if change >= DUST else 0, snapshot.next_indices[1])
-    outputs = [PartialTxOutput(scriptpubkey=script, value=amount)]
+    outputs = [PartialTxOutput(scriptpubkey=destination_script(addr, wallet.network), value=value)
+               for addr, value in recipients]
     if change >= DUST:
         change_addr = wallet.address(1, snapshot.next_indices[1])
         outputs.append(PartialTxOutput(scriptpubkey=destination_script(change_addr, wallet.network), value=change))
@@ -312,7 +341,9 @@ def prepare(wallet, snapshot, destination, amount, fee_rate=COIN // 100, *, run=
     if not tx.is_complete():
         raise ValueError(tr("Could not sign all inputs."))
     raw = tx.serialize_to_network()
-    return {"network": wallet.network, "txid": Transaction(raw).txid(), "hex": raw, "address": destination, "amount": amount, "fee": fee}
+    return {"network": wallet.network, "txid": Transaction(raw).txid(), "hex": raw,
+            "address": ", ".join(addr for addr, _ in recipients), "amount": amount, "fee": fee,
+            "recipients": [{"address": addr, "amount": value} for addr, value in recipients]}
 
 
 def seen(payment, *, run=None):

@@ -41,7 +41,6 @@
   "About Qt": "Qt Hakkında",
   "Pepecoin {network} address": "Pepecoin {network} adresi",
   "Recipient": "Kime",
-  "Amount": "Miktar",
   "Max": "Maksimum",
   "Pay…": "Ödeme…",
   "Clear": "Temizle",
@@ -73,7 +72,6 @@
   "Change": "Değiştir",
   "Retry broadcast": "Yayını yeniden dene",
   "Payment": "Ödeme",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Ağ: Pepecoin {network}\nAlıcı: {address}\nTutar: {amount} PEP\nÜcret: {fee} PEP",
   "Confirm payment": "Ödemeyi onayla",
   "Checking inputs and fee…": "Girişler ve ücret kontrol ediliyor…",
   "Complete the previous payment first.": "Önce önceki ödemeyi tamamlayın.",
@@ -88,7 +86,6 @@
   "Sign…": "İmza…",
   "Save for the next cosigner": "Bir sonraki ortak imzalayana saklayın",
   "Broadcast the signed transaction?": "İmzalanan işlem yayınlansın mı?",
-  "\nFee: {fee} PEP": "\nÜcret: {fee} PEP",
   "Signing transaction…": "İşlem imzalanıyor...",
   "Transaction broadcast": "İşlem yayını",
   "Broadcasting transaction to PEP {network}…": "İşlem PEP {network} 'ye yayınlanıyor…",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Sunucu başka bir hesaba ait verileri döndürdü.",
   "The address returned by the server does not match the wallet address.": "Sunucunun döndürdüğü adres, cüzdan adresiyle eşleşmiyor.",
   "The transaction history belongs to a different account.": "İşlem geçmişi farklı bir hesaba ait.",
-  "The minimum amount is 0.01 PEP.": "Minimum tutar 0.01 PEP 'dir.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Tutarı ve ücreti karşılamak için yeterli sayıda onaylanmış PEP.",
   "The previous transaction failed verification.": "Önceki işlem doğrulamada başarısız oldu.",
   "The input amount or owner does not match.": "Girilen miktar veya sahip eşleşmiyor.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Aygıt adresi dışa aktarılan anahtarla eşleşmiyor.",
   "The connected Ledger belongs to another wallet.": "Bağlı Ledger başka bir cüzdana ait.",
   "New version: {version}": "Yeni sürüm: {version}",
-  "Frozen": "Dondurulmuş"
+  "Frozen": "Dondurulmuş",
+  "Add recipient": "Alıcı ekle",
+  "Remove recipient": "Alıcıyı kaldır",
+  "Enter between 1 and 100 recipients.": "1 ile 100 arasında alıcı girin."
 }

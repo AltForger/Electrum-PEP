@@ -41,7 +41,6 @@
   "About Qt": "Par Qt",
   "Pepecoin {network} address": "Pepecoin {network} adrese",
   "Recipient": "Maksāt uz",
-  "Amount": "Summa",
   "Max": "Maks.",
   "Pay…": "Maksāt…",
   "Clear": "Notīrīt",
@@ -73,7 +72,6 @@
   "Change": "Atlikums",
   "Retry broadcast": "Mēģiniet pārraidīt vēlreiz",
   "Payment": "Samaksa",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Tīkls: Pepecoin {network}\nSaņēmējs: {address}\nSumma: {amount} PEP\nMaksa: {fee} PEP",
   "Confirm payment": "Apstipriniet maksājumu",
   "Checking inputs and fee…": "Notiek ievades un maksas pārbaude…",
   "Complete the previous payment first.": "Vispirms aizpildiet iepriekšējo maksājumu.",
@@ -88,7 +86,6 @@
   "Sign…": "Parakstīt…",
   "Save for the next cosigner": "Saglabājiet nākamajam līdzautoram",
   "Broadcast the signed transaction?": "Pārraidīt parakstīto darījumu?",
-  "\nFee: {fee} PEP": "\nMaksa: {fee} PEP",
   "Signing transaction…": "Paraksta transakciju...",
   "Transaction broadcast": "Darījumu raidījums",
   "Broadcasting transaction to PEP {network}…": "Apraides darījums uz PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Serveris atgrieza datus par citu kontu.",
   "The address returned by the server does not match the wallet address.": "Servera atgrieztā adrese nesakrīt ar maka adresi.",
   "The transaction history belongs to a different account.": "Darījumu vēsture pieder citam kontam.",
-  "The minimum amount is 0.01 PEP.": "Minimālā summa ir 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nepietiekami apstiprināts PEP summas un maksas segšanai.",
   "The previous transaction failed verification.": "Iepriekšējā darījuma pārbaude neizdevās.",
   "The input amount or owner does not match.": "Ievadītā summa vai īpašnieks nesakrīt.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Ierīces adrese neatbilst eksportētajai atslēgai.",
   "The connected Ledger belongs to another wallet.": "Pieslēgtais Ledger pieder citam makam.",
   "New version: {version}": "Jauna versija: {version}",
-  "Frozen": "Iesaldēts"
+  "Frozen": "Iesaldēts",
+  "Add recipient": "Pievienot saņēmēju",
+  "Remove recipient": "Noņemt saņēmēju",
+  "Enter between 1 and 100 recipients.": "Ievadiet no 1 līdz 100 saņēmējiem."
 }

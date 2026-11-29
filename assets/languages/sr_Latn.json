@@ -41,7 +41,6 @@
   "About Qt": "O Kt",
   "Pepecoin {network} address": "Pepecoin {network} adresa",
   "Recipient": "Primalac",
-  "Amount": "Iznos",
   "Max": "Mak",
   "Pay…": "Plati…",
   "Clear": "Jasno",
@@ -73,7 +72,6 @@
   "Change": "Promena",
   "Retry broadcast": "Ponovite emitovanje",
   "Payment": "Plaćanje",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Mreža: Pepecoin {network} \n Primalac: {address} \n Iznos: {amount} PEP \n Naknada: {fee} PEP",
   "Confirm payment": "Potvrdite plaćanje",
   "Checking inputs and fee…": "Provera unosa i naknada…",
   "Complete the previous payment first.": "Prvo izvršite prethodnu uplatu.",
@@ -88,7 +86,6 @@
   "Sign…": "Znak…",
   "Save for the next cosigner": "Sačuvajte za sledećeg potpisnika",
   "Broadcast the signed transaction?": "Emitovati potpisanu transakciju?",
-  "\nFee: {fee} PEP": "\nNaknada: {fee} PEP",
   "Signing transaction…": "Potpisivanje transakcije…",
   "Transaction broadcast": "Emitovanje transakcije",
   "Broadcasting transaction to PEP {network}…": "Emitovanje transakcije na PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Server je vratio podatke za drugi nalog.",
   "The address returned by the server does not match the wallet address.": "Adresa koju je vratio server se ne poklapa sa adresom novčanika.",
   "The transaction history belongs to a different account.": "Istorija transakcija pripada drugom nalogu.",
-  "The minimum amount is 0.01 PEP.": "Minimalni iznos je 0.01 PEP .",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nedovoljno potvrđeno PEP za pokrivanje iznosa i naknade.",
   "The previous transaction failed verification.": "Prethodna transakcija nije uspela u verifikaciji.",
   "The input amount or owner does not match.": "Uneti iznos ili vlasnik se ne poklapaju.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Adresa uređaja se ne podudara sa izvezenim ključem.",
   "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugom novčaniku.",
   "New version: {version}": "Nova verzija: {version}",
-  "Frozen": "Zamrznuto"
+  "Frozen": "Zamrznuto",
+  "Add recipient": "Dodaj primaoca",
+  "Remove recipient": "Ukloni primaoca",
+  "Enter between 1 and 100 recipients.": "Unesite od 1 do 100 primalaca."
 }

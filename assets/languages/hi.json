@@ -41,7 +41,6 @@
   "About Qt": "क्यूटी के बारे में",
   "Pepecoin {network} address": "Pepecoin {network} पता",
   "Recipient": "प्राप्तकर्ता",
-  "Amount": "राशि",
   "Max": "अधिकतम",
   "Pay…": "भुगतान करें…",
   "Clear": "साफ़",
@@ -73,7 +72,6 @@
   "Change": "परिवर्तन",
   "Retry broadcast": "पुनः प्रसारण का प्रयास करें",
   "Payment": "भुगतान",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "नेटवर्क: Pepecoin {network}\nप्राप्तकर्ता: {address}\nराशि: {amount} PEP\nशुल्क: {fee} PEP",
   "Confirm payment": "भुगतान की पुष्टि करें",
   "Checking inputs and fee…": "इनपुट और शुल्क की जाँच हो रही है...",
   "Complete the previous payment first.": "पहले पिछला भुगतान पूरा करें.",
@@ -88,7 +86,6 @@
   "Sign…": "साइन…",
   "Save for the next cosigner": "अगले सहहस्ताक्षरकर्ता के लिए सहेजें",
   "Broadcast the signed transaction?": "हस्ताक्षरित लेनदेन प्रसारित करें?",
-  "\nFee: {fee} PEP": "\nशुल्क: {fee} PEP",
   "Signing transaction…": "लेन-देन पर हस्ताक्षर…",
   "Transaction broadcast": "लेन-देन प्रसारण",
   "Broadcasting transaction to PEP {network}…": "PEP {network} पर लेनदेन का प्रसारण…",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "सर्वर ने दूसरे खाते के लिए डेटा लौटाया।",
   "The address returned by the server does not match the wallet address.": "सर्वर द्वारा लौटाया गया पता वॉलेट पते से मेल नहीं खाता।",
   "The transaction history belongs to a different account.": "लेन-देन इतिहास एक अलग खाते से संबंधित है।",
-  "The minimum amount is 0.01 PEP.": "न्यूनतम राशि 0.01 PEP है.",
   "Insufficient confirmed PEP to cover the amount and fee.": "राशि और शुल्क को कवर करने के लिए अपर्याप्त पुष्टि PEP ।",
   "The previous transaction failed verification.": "पिछला लेनदेन सत्यापन में विफल रहा।",
   "The input amount or owner does not match.": "इनपुट राशि या स्वामी मेल नहीं खाता।",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "डिवाइस का पता निर्यात की गई कुंजी से मेल नहीं खाता।",
   "The connected Ledger belongs to another wallet.": "कनेक्टेड Ledger दूसरे वॉलेट का है।",
   "New version: {version}": "नया संस्करण: {version}",
-  "Frozen": "फ़्रीज़ किया गया"
+  "Frozen": "फ़्रीज़ किया गया",
+  "Add recipient": "प्राप्तकर्ता जोड़ें",
+  "Remove recipient": "प्राप्तकर्ता हटाएँ",
+  "Enter between 1 and 100 recipients.": "1 से 100 प्राप्तकर्ता दर्ज करें।"
 }

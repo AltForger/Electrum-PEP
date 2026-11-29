@@ -41,7 +41,6 @@
   "About Qt": "O Qt",
   "Pepecoin {network} address": "Naslov Pepecoin {network}",
   "Recipient": "Prejemnik",
-  "Amount": "Znesek",
   "Max": "Maks",
   "Pay…": "Plačaj...",
   "Clear": "Jasno",
@@ -73,7 +72,6 @@
   "Change": "Sprememba",
   "Retry broadcast": "Poskusi znova oddajati",
   "Payment": "Plačilo",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Omrežje: Pepecoin {network}\nPrejemnik: {address}\nZnesek: {amount} PEP\nProvizija: {fee} PEP",
   "Confirm payment": "Potrdite plačilo",
   "Checking inputs and fee…": "Preverjanje vnosov in pristojbin...",
   "Complete the previous payment first.": "Najprej dokončajte prejšnje plačilo.",
@@ -88,7 +86,6 @@
   "Sign…": "Podpiši…",
   "Save for the next cosigner": "Shranite za naslednjega sopodpisnika",
   "Broadcast the signed transaction?": "Oddajati podpisano transakcijo?",
-  "\nFee: {fee} PEP": "\nPristojbina: {fee} PEP",
   "Signing transaction…": "Podpis transakcije...",
   "Transaction broadcast": "Oddaja transakcije",
   "Broadcasting transaction to PEP {network}…": "Transakcija oddajanja na PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Strežnik je vrnil podatke za drug račun.",
   "The address returned by the server does not match the wallet address.": "Naslov, ki ga je vrnil strežnik, se ne ujema z naslovom denarnice.",
   "The transaction history belongs to a different account.": "Zgodovina transakcij pripada drugemu računu.",
-  "The minimum amount is 0.01 PEP.": "Najmanjši znesek je 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nezadostno potrjeno PEP za pokritje zneska in pristojbine.",
   "The previous transaction failed verification.": "Prejšnja transakcija ni bila preverjena.",
   "The input amount or owner does not match.": "Vneseni znesek ali lastnik se ne ujema.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Naslov naprave se ne ujema z izvoženim ključem.",
   "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugi denarnici.",
   "New version: {version}": "Nova različica: {version}",
-  "Frozen": "Zamrznjeno"
+  "Frozen": "Zamrznjeno",
+  "Add recipient": "Dodaj prejemnika",
+  "Remove recipient": "Odstrani prejemnika",
+  "Enter between 1 and 100 recipients.": "Vnesite od 1 do 100 prejemnikov."
 }

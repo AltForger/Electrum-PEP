@@ -41,7 +41,6 @@
   "About Qt": "O Qt",
   "Pepecoin {network} address": "Adresa Pepecoin {network}",
   "Recipient": "Komu",
-  "Amount": "Částka",
   "Max": "Maximum",
   "Pay…": "Zaplatit...",
   "Clear": "Vymazat",
@@ -73,7 +72,6 @@
   "Change": "Drobné",
   "Retry broadcast": "Opakujte vysílání",
   "Payment": "Platba",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Síť: Pepecoin {network}\nPříjemce: {address}\nČástka: {amount} PEP\nPoplatek: {fee} PEP",
   "Confirm payment": "Potvrdit platbu",
   "Checking inputs and fee…": "Kontrola vstupů a poplatku…",
   "Complete the previous payment first.": "Nejprve dokončete předchozí platbu.",
@@ -88,7 +86,6 @@
   "Sign…": "Podepsat…",
   "Save for the next cosigner": "Uložte pro dalšího spolupodepisovatele",
   "Broadcast the signed transaction?": "Vysílat podepsanou transakci?",
-  "\nFee: {fee} PEP": "\nPoplatek: {fee} PEP",
   "Signing transaction…": "Podepisování transakce...",
   "Transaction broadcast": "Transakční vysílání",
   "Broadcasting transaction to PEP {network}…": "Transakce vysílání do PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Server vrátil data pro jiný účet.",
   "The address returned by the server does not match the wallet address.": "Adresa vrácená serverem neodpovídá adrese peněženky.",
   "The transaction history belongs to a different account.": "Historie transakcí patří k jinému účtu.",
-  "The minimum amount is 0.01 PEP.": "Minimální částka je 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nedostatek potvrzeného PEP k pokrytí částky a poplatku.",
   "The previous transaction failed verification.": "Předchozí transakce se nepodařilo ověřit.",
   "The input amount or owner does not match.": "Zadaná částka nebo vlastník nesouhlasí.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Adresa zařízení neodpovídá exportovanému klíči.",
   "The connected Ledger belongs to another wallet.": "Připojená Ledger patří do jiné peněženky.",
   "New version: {version}": "Nová verze: {version}",
-  "Frozen": "Zmrazeno"
+  "Frozen": "Zmrazeno",
+  "Add recipient": "Přidat příjemce",
+  "Remove recipient": "Odebrat příjemce",
+  "Enter between 1 and 100 recipients.": "Zadejte 1 až 100 příjemců."
 }

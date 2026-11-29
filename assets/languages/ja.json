@@ -41,7 +41,6 @@
   "About Qt": "Qtについて",
   "Pepecoin {network} address": "Pepecoin {network} アドレス",
   "Recipient": "送信先",
-  "Amount": "金額",
   "Max": "最大",
   "Pay…": "支払い...",
   "Clear": "クリア",
@@ -73,7 +72,6 @@
   "Change": "お釣り",
   "Retry broadcast": "ブロードキャストを再試行します",
   "Payment": "支払い",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP",
   "Confirm payment": "支払いを確認",
   "Checking inputs and fee…": "入力と料金を確認中…",
   "Complete the previous payment first.": "まず前回の支払いを完了してください。",
@@ -88,7 +86,6 @@
   "Sign…": "署名…",
   "Save for the next cosigner": "次の連帯保証人のために取っておきます",
   "Broadcast the signed transaction?": "署名されたトランザクションをブロードキャストしますか?",
-  "\nFee: {fee} PEP": "\n料金: {fee} PEP",
   "Signing transaction…": "取引の署名中...",
   "Transaction broadcast": "トランザクションブロードキャスト",
   "Broadcasting transaction to PEP {network}…": "PEP {network} へのブロードキャスト トランザクション …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "サーバーは別のアカウントのデータを返しました。",
   "The address returned by the server does not match the wallet address.": "サーバーから返されたアドレスがウォレットのアドレスと一致しません。",
   "The transaction history belongs to a different account.": "取引履歴は別のアカウントに属しています。",
-  "The minimum amount is 0.01 PEP.": "最小金額は 0.01 PEP です。",
   "Insufficient confirmed PEP to cover the amount and fee.": "金額と料金をカバーするには確認済みの PEP が不十分です。",
   "The previous transaction failed verification.": "前のトランザクションは検証に失敗しました。",
   "The input amount or owner does not match.": "入力された金額または所有者が一致しません。",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "デバイス アドレスがエクスポートされたキーと一致しません。",
   "The connected Ledger belongs to another wallet.": "接続された Ledger は別のウォレットに属しています。",
   "New version: {version}": "新しいバージョン：{version}",
-  "Frozen": "凍結"
+  "Frozen": "凍結",
+  "Add recipient": "受取人を追加",
+  "Remove recipient": "受取人を削除",
+  "Enter between 1 and 100 recipients.": "受取人を1～100件入力してください。"
 }

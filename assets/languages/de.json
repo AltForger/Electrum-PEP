@@ -41,7 +41,6 @@
   "About Qt": "Über Qt",
   "Pepecoin {network} address": "Pepecoin {network} -Adresse",
   "Recipient": "Zahle an",
-  "Amount": "Betrag",
   "Max": "Max",
   "Pay…": "Bezahlen...",
   "Clear": "Löschen",
@@ -73,7 +72,6 @@
   "Change": "Wechselgeld",
   "Retry broadcast": "Übertragung erneut versuchen",
   "Payment": "Zahlung",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Netzwerk: Pepecoin {network}\nEmpfänger: {address}\nBetrag: {amount} PEP\nGebühr: {fee} PEP",
   "Confirm payment": "Zahlung bestätigen",
   "Checking inputs and fee…": "Eingaben und Gebühren prüfen…",
   "Complete the previous payment first.": "Schließen Sie zuerst die vorherige Zahlung ab.",
@@ -88,7 +86,6 @@
   "Sign…": "Signieren…",
   "Save for the next cosigner": "Für den nächsten Mitunterzeichner speichern",
   "Broadcast the signed transaction?": "Die unterzeichnete Transaktion übertragen?",
-  "\nFee: {fee} PEP": "\nGebühr: {fee} PEP",
   "Signing transaction…": "Transaktion wird signiert...",
   "Transaction broadcast": "Transaktionsübertragung",
   "Broadcasting transaction to PEP {network}…": "Übertragungstransaktion an PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Der Server hat Daten für ein anderes Konto zurückgegeben.",
   "The address returned by the server does not match the wallet address.": "Die vom Server zurückgegebene Adresse stimmt nicht mit der Wallet-Adresse überein.",
   "The transaction history belongs to a different account.": "Der Transaktionsverlauf gehört zu einem anderen Konto.",
-  "The minimum amount is 0.01 PEP.": "Der Mindestbetrag ist 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Der bestätigte PEP reicht nicht aus, um den Betrag und die Gebühr abzudecken.",
   "The previous transaction failed verification.": "Die Überprüfung der vorherigen Transaktion ist fehlgeschlagen.",
   "The input amount or owner does not match.": "Der eingegebene Betrag oder Eigentümer stimmt nicht überein.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Die Geräteadresse stimmt nicht mit dem exportierten Schlüssel überein.",
   "The connected Ledger belongs to another wallet.": "Der verbundene Ledger gehört zu einem anderen Wallet.",
   "New version: {version}": "Neue Version: {version}",
-  "Frozen": "Eingefroren"
+  "Frozen": "Eingefroren",
+  "Add recipient": "Empfänger hinzufügen",
+  "Remove recipient": "Empfänger entfernen",
+  "Enter between 1 and 100 recipients.": "Geben Sie zwischen 1 und 100 Empfänger ein."
 }

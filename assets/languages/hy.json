@@ -41,7 +41,6 @@
   "About Qt": "Քթ",
   "Pepecoin {network} address": "Pepecoin {network} հասցե",
   "Recipient": "Վճարել",
-  "Amount": "Գումարի չափը",
   "Max": "Մաքս",
   "Pay…": "Վճարել…",
   "Clear": "Հասկանալի է",
@@ -73,7 +72,6 @@
   "Change": "Փոփոխություն",
   "Retry broadcast": "Կրկին փորձեք հեռարձակումը",
   "Payment": "Վճարում",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Ցանց՝ Pepecoin {network}\nՍտացող՝ {address}\nԳումարը՝ {amount} PEP\nՎարձ՝ {fee} PEP",
   "Confirm payment": "Հաստատեք վճարումը",
   "Checking inputs and fee…": "Մուտքագրումների և վճարների ստուգում…",
   "Complete the previous payment first.": "Նախ լրացրեք նախորդ վճարումը:",
@@ -88,7 +86,6 @@
   "Sign…": "Նշան…",
   "Save for the next cosigner": "Պահպանեք հաջորդ ստորագրողի համար",
   "Broadcast the signed transaction?": "Հեռարձակե՞լ ստորագրված գործարքը։",
-  "\nFee: {fee} PEP": "\nՎճար՝ {fee} PEP",
   "Signing transaction…": "Գործարքի ստորագրում…",
   "Transaction broadcast": "Գործարքի հեռարձակում",
   "Broadcasting transaction to PEP {network}…": "Հեռարձակման գործարք PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Սերվերը վերադարձրեց տվյալներ մեկ այլ հաշվի համար:",
   "The address returned by the server does not match the wallet address.": "Սերվերի կողմից վերադարձված հասցեն չի համապատասխանում դրամապանակի հասցեին:",
   "The transaction history belongs to a different account.": "Գործարքի պատմությունը պատկանում է մեկ այլ հաշվի:",
-  "The minimum amount is 0.01 PEP.": "Նվազագույն գումարը 0.01 PEP է:",
   "Insufficient confirmed PEP to cover the amount and fee.": "Անբավարար հաստատված PEP գումարը և վճարը ծածկելու համար:",
   "The previous transaction failed verification.": "Նախորդ գործարքի ստուգումը ձախողվեց:",
   "The input amount or owner does not match.": "Մուտքային գումարը կամ սեփականատերը չեն համընկնում:",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Սարքի հասցեն չի համապատասխանում արտահանված բանալիին:",
   "The connected Ledger belongs to another wallet.": "Միացված Ledger -ը պատկանում է մեկ այլ դրամապանակի:",
   "New version: {version}": "Նոր տարբերակ: {version}",
-  "Frozen": "Սառեցված"
+  "Frozen": "Սառեցված",
+  "Add recipient": "Ավելացնել ստացող",
+  "Remove recipient": "Հեռացնել ստացողին",
+  "Enter between 1 and 100 recipients.": "Մուտքագրեք 1-ից 100 ստացող։"
 }

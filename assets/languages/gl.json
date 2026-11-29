@@ -41,7 +41,6 @@
   "About Qt": "Sobre Qt",
   "Pepecoin {network} address": "Pepecoin {network} enderezo",
   "Recipient": "Destinatario",
-  "Amount": "Importe",
   "Max": "Máx",
   "Pay…": "Pagar...",
   "Clear": "Claro",
@@ -73,7 +72,6 @@
   "Change": "Cambio",
   "Retry broadcast": "Volve tentar transmitir",
   "Payment": "Pagamento",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Rede: Pepecoin {network}\nDestinatario: {address}\nImporte: {amount} PEP\nTaxa: {fee} PEP",
   "Confirm payment": "Confirmar pago",
   "Checking inputs and fee…": "Comprobando entradas e taxa...",
   "Complete the previous payment first.": "Complete primeiro o pago anterior.",
@@ -88,7 +86,6 @@
   "Sign…": "Asinar...",
   "Save for the next cosigner": "Gardar para o próximo cosignatario",
   "Broadcast the signed transaction?": "¿Difundir a transacción asinada?",
-  "\nFee: {fee} PEP": "\nTaxa: {fee} PEP",
   "Signing transaction…": "Asinando transacción...",
   "Transaction broadcast": "Transacción de difusión",
   "Broadcasting transaction to PEP {network}…": "Transacción de transmisión a PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "O servidor devolveu datos doutra conta.",
   "The address returned by the server does not match the wallet address.": "O enderezo devolto polo servidor non coincide co enderezo da carteira.",
   "The transaction history belongs to a different account.": "O historial de transaccións pertence a unha conta diferente.",
-  "The minimum amount is 0.01 PEP.": "O importe mínimo é 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP confirmado insuficiente para cubrir o importe e a taxa.",
   "The previous transaction failed verification.": "Fallou a verificación da transacción anterior.",
   "The input amount or owner does not match.": "O importe introducido ou o propietario non coincide.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "O enderezo do dispositivo non coincide coa clave exportada.",
   "The connected Ledger belongs to another wallet.": "O Ledger conectado pertence a outra carteira.",
   "New version: {version}": "Nova versión: {version}",
-  "Frozen": "Conxelada"
+  "Frozen": "Conxelada",
+  "Add recipient": "Engadir destinatario",
+  "Remove recipient": "Eliminar destinatario",
+  "Enter between 1 and 100 recipients.": "Introduza entre 1 e 100 destinatarios."
 }

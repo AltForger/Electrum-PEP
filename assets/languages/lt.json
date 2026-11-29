@@ -41,7 +41,6 @@
   "About Qt": "Apie Qt",
   "Pepecoin {network} address": "Pepecoin {network} adresas",
   "Recipient": "Gavėjas",
-  "Amount": "Suma",
   "Max": "Maks",
   "Pay…": "Mokėti…",
   "Clear": "Aišku",
@@ -73,7 +72,6 @@
   "Change": "Keisti",
   "Retry broadcast": "Bandykite transliuoti dar kartą",
   "Payment": "Apmokėjimas",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Tinklas: Pepecoin {network}\nGavėjas: {address}\nKiekis: {amount} PEP\nMokestis: {fee} PEP",
   "Confirm payment": "Patvirtinkite mokėjimą",
   "Checking inputs and fee…": "Tikrinami įėjimai ir mokestis…",
   "Complete the previous payment first.": "Pirmiausia atlikite ankstesnį mokėjimą.",
@@ -88,7 +86,6 @@
   "Sign…": "Pasižymėkite…",
   "Save for the next cosigner": "Išsaugokite kitam kosigneriui",
   "Broadcast the signed transaction?": "Transliuoti pasirašytą sandorį?",
-  "\nFee: {fee} PEP": "\nMokestis: {fee} PEP",
   "Signing transaction…": "Pasirašoma operacija…",
   "Transaction broadcast": "Sandorio transliacija",
   "Broadcasting transaction to PEP {network}…": "Transliavimo operacija į PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Serveris grąžino kitos paskyros duomenis.",
   "The address returned by the server does not match the wallet address.": "Serverio grąžintas adresas nesutampa su piniginės adresu.",
   "The transaction history belongs to a different account.": "Operacijų istorija priklauso kitai paskyrai.",
-  "The minimum amount is 0.01 PEP.": "Minimali suma yra 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Nepakanka patvirtinto PEP sumai ir mokesčiui padengti.",
   "The previous transaction failed verification.": "Nepavyko patikrinti ankstesnės operacijos.",
   "The input amount or owner does not match.": "Įvesties suma arba savininkas nesutampa.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Įrenginio adresas nesutampa su eksportuotu raktu.",
   "The connected Ledger belongs to another wallet.": "Prijungtas Ledger priklauso kitai piniginei.",
   "New version: {version}": "Nauja versija: {version}",
-  "Frozen": "Užšaldyta"
+  "Frozen": "Užšaldyta",
+  "Add recipient": "Pridėti gavėją",
+  "Remove recipient": "Pašalinti gavėją",
+  "Enter between 1 and 100 recipients.": "Įveskite nuo 1 iki 100 gavėjų."
 }

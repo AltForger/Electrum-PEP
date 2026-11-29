@@ -41,7 +41,6 @@
   "About Qt": "حول كيو تي",
   "Pepecoin {network} address": "عنوان Pepecoin {network}",
   "Recipient": "دفع لــ",
-  "Amount": "القيمة",
   "Max": "اقصى حد",
   "Pay…": "ادفع…",
   "Clear": "مسح",
@@ -73,7 +72,6 @@
   "Change": "التغيير",
   "Retry broadcast": "أعد محاولة البث",
   "Payment": "الدفع",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "الشبكة: Pepecoin {network}\nالمستلم: {address}\nالمبلغ: {amount} PEP\nالرسوم: {fee} PEP",
   "Confirm payment": "تأكيد الدفع",
   "Checking inputs and fee…": "فحص المدخلات والرسوم…",
   "Complete the previous payment first.": "أكمل الدفعة السابقة أولاً.",
@@ -88,7 +86,6 @@
   "Sign…": "وقع…",
   "Save for the next cosigner": "حفظ للموقع التالي",
   "Broadcast the signed transaction?": "بث المعاملة الموقعة؟",
-  "\nFee: {fee} PEP": "\nالرسوم: {fee} PEP",
   "Signing transaction…": "توقيع المعاملة...",
   "Transaction broadcast": "بث المعاملات",
   "Broadcasting transaction to PEP {network}…": "معاملة البث إلى PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "قام الخادم بإرجاع بيانات لحساب آخر.",
   "The address returned by the server does not match the wallet address.": "العنوان الذي أعاده الخادم لا يتطابق مع عنوان المحفظة.",
   "The transaction history belongs to a different account.": "تاريخ المعاملة ينتمي إلى حساب مختلف.",
-  "The minimum amount is 0.01 PEP.": "الحد الأدنى للمبلغ هو 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP المؤكدة غير كافية لتغطية المبلغ والرسوم.",
   "The previous transaction failed verification.": "فشل التحقق من المعاملة السابقة.",
   "The input amount or owner does not match.": "المبلغ المدخل أو المالك غير متطابق.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "عنوان الجهاز لا يتطابق مع المفتاح المصدر.",
   "The connected Ledger belongs to another wallet.": "ينتمي Ledger المتصل إلى محفظة أخرى.",
   "New version: {version}": "إصدار جديد: {version}",
-  "Frozen": "مجمّد"
+  "Frozen": "مجمّد",
+  "Add recipient": "إضافة مستلم",
+  "Remove recipient": "إزالة المستلم",
+  "Enter between 1 and 100 recipients.": "أدخل من مستلم واحد إلى 100 مستلم."
 }

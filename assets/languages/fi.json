@@ -41,7 +41,6 @@
   "About Qt": "Tietoja Qt",
   "Pepecoin {network} address": "Pepecoin {network} osoite",
   "Recipient": "Vastaanottaja",
-  "Amount": "Määrä",
   "Max": "Max",
   "Pay…": "Maksa…",
   "Clear": "Clear",
@@ -73,7 +72,6 @@
   "Change": "Muuta",
   "Retry broadcast": "Yritä lähetystä uudelleen",
   "Payment": "Maksu",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Verkko: Pepecoin {network}\nVastaanottaja: {address}\nMäärä: {amount} PEP\nMaksu: {fee} PEP",
   "Confirm payment": "Vahvista maksu",
   "Checking inputs and fee…": "Tarkistetaan syötteitä ja maksua…",
   "Complete the previous payment first.": "Suorita edellinen maksu ensin.",
@@ -88,7 +86,6 @@
   "Sign…": "Merkitse…",
   "Save for the next cosigner": "Säästä seuraavaa allekirjoittajaa varten",
   "Broadcast the signed transaction?": "Lähetetäänkö allekirjoitettu tapahtuma?",
-  "\nFee: {fee} PEP": "\nMaksu: {fee} PEP",
   "Signing transaction…": "Allekirjoitetaan tapahtumaa…",
   "Transaction broadcast": "Tapahtumalähetys",
   "Broadcasting transaction to PEP {network}…": "Lähetystapahtuma PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Palvelin palautti toisen tilin tiedot.",
   "The address returned by the server does not match the wallet address.": "Palvelimen palauttama osoite ei vastaa lompakon osoitetta.",
   "The transaction history belongs to a different account.": "Tapahtumahistoria kuuluu eri tilille.",
-  "The minimum amount is 0.01 PEP.": "Vähimmäismäärä on 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Vahvistettu PEP ei riitä kattamaan summaa ja maksua.",
   "The previous transaction failed verification.": "Edellisen tapahtuman vahvistus epäonnistui.",
   "The input amount or owner does not match.": "Syötemäärä tai omistaja ei täsmää.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Laitteen osoite ei vastaa vietyä avainta.",
   "The connected Ledger belongs to another wallet.": "Yhdistetty Ledger kuuluu toiseen lompakkoon.",
   "New version: {version}": "Uusi versio: {version}",
-  "Frozen": "Jäädytetty"
+  "Frozen": "Jäädytetty",
+  "Add recipient": "Lisää vastaanottaja",
+  "Remove recipient": "Poista vastaanottaja",
+  "Enter between 1 and 100 recipients.": "Syötä 1–100 vastaanottajaa."
 }

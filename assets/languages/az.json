@@ -41,7 +41,6 @@
   "About Qt": "Qt haqqında",
   "Pepecoin {network} address": "Pepecoin {network} ünvanı",
   "Recipient": "Qəbul edən",
-  "Amount": "Miqdar",
   "Max": "Maks",
   "Pay…": "Ödəniş...",
   "Clear": "Təmizlə",
@@ -73,7 +72,6 @@
   "Change": "Dəyişdir",
   "Retry broadcast": "Yenidən yayıma cəhd edin",
   "Payment": "Ödəniş",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Şəbəkə: Pepecoin {network}\nAlıcı: {address}\nMəbləğ: {amount} PEP\nRüsum: {fee} PEP",
   "Confirm payment": "Ödənişi təsdiqlə",
   "Checking inputs and fee…": "Daxiletmə və ödəniş yoxlanılır...",
   "Complete the previous payment first.": "Əvvəlcə əvvəlki ödənişi tamamlayın.",
@@ -88,7 +86,6 @@
   "Sign…": "İmza…",
   "Save for the next cosigner": "Növbəti kosigner üçün saxla",
   "Broadcast the signed transaction?": "İmzalanmış əməliyyatı yayımlayın?",
-  "\nFee: {fee} PEP": "\nÖdəniş: {fee} PEP",
   "Signing transaction…": "Əməliyyat imzalanır...",
   "Transaction broadcast": "Əməliyyat yayımı",
   "Broadcasting transaction to PEP {network}…": "PEP {network} -ə yayım əməliyyatı …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Server başqa hesab üçün məlumatları qaytardı.",
   "The address returned by the server does not match the wallet address.": "Serverin qaytardığı ünvan pul kisəsinin ünvanına uyğun gəlmir.",
   "The transaction history belongs to a different account.": "Əməliyyat tarixçəsi başqa hesaba aiddir.",
-  "The minimum amount is 0.01 PEP.": "Minimum məbləğ 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Məbləği və haqqı ödəmək üçün təsdiqlənmiş PEP kifayət deyil.",
   "The previous transaction failed verification.": "Əvvəlki əməliyyatın yoxlanılması uğursuz oldu.",
   "The input amount or owner does not match.": "Daxil edilən məbləğ və ya sahib uyğun gəlmir.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Cihaz ünvanı ixrac edilmiş açarla uyğun gəlmir.",
   "The connected Ledger belongs to another wallet.": "Qoşulmuş Ledger başqa pul kisəsinə məxsusdur.",
   "New version: {version}": "Yeni versiya: {version}",
-  "Frozen": "Dondurulmuş"
+  "Frozen": "Dondurulmuş",
+  "Add recipient": "Alıcı əlavə et",
+  "Remove recipient": "Alıcını sil",
+  "Enter between 1 and 100 recipients.": "1 ilə 100 arasında alıcı daxil edin."
 }

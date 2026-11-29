@@ -41,7 +41,6 @@
   "About Qt": "Sobre Qt",
   "Pepecoin {network} address": "Morada Pepecoin {network}",
   "Recipient": "Pagar a",
-  "Amount": "Quantia",
   "Max": "Máx",
   "Pay…": "Pagar…",
   "Clear": "Limpar",
@@ -73,7 +72,6 @@
   "Change": "Troco",
   "Retry broadcast": "Tentar transmitir novamente",
   "Payment": "Pagamento",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Rede: Pepecoin {network}\nDestinatário: {address}\nValor: {amount} PEP\nTaxa: {fee} PEP",
   "Confirm payment": "Confirme o pagamento",
   "Checking inputs and fee…": "Verificação de inputs e taxas…",
   "Complete the previous payment first.": "Conclua primeiro o pagamento anterior.",
@@ -88,7 +86,6 @@
   "Sign…": "Assinar…",
   "Save for the next cosigner": "Poupe para o próximo fiador",
   "Broadcast the signed transaction?": "Transmitir a transação assinada?",
-  "\nFee: {fee} PEP": "\nTaxa: {fee} PEP",
   "Signing transaction…": "A assinar transação...",
   "Transaction broadcast": "Transmissão de transação",
   "Broadcasting transaction to PEP {network}…": "Transação de transmissão para PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "O servidor devolveu dados para outra conta.",
   "The address returned by the server does not match the wallet address.": "O endereço devolvido pelo servidor não corresponde ao endereço da carteira.",
   "The transaction history belongs to a different account.": "O histórico de transações pertence a uma conta diferente.",
-  "The minimum amount is 0.01 PEP.": "O valor mínimo é 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP confirmado insuficiente para cobrir o valor e a taxa.",
   "The previous transaction failed verification.": "A transação anterior falhou a verificação.",
   "The input amount or owner does not match.": "O valor ou proprietário introduzido não corresponde.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "O endereço do dispositivo não corresponde à chave exportada.",
   "The connected Ledger belongs to another wallet.": "O Ledger ligado pertence a outra carteira.",
   "New version: {version}": "Nova versão: {version}",
-  "Frozen": "Congelada"
+  "Frozen": "Congelada",
+  "Add recipient": "Adicionar destinatário",
+  "Remove recipient": "Remover destinatário",
+  "Enter between 1 and 100 recipients.": "Introduza entre 1 e 100 destinatários."
 }

@@ -41,7 +41,6 @@
   "About Qt": "关于Qt",
   "Pepecoin {network} address": "Pepecoin {network} 地址",
   "Recipient": "支付给",
-  "Amount": "金额",
   "Max": "最大值",
   "Pay…": "支付…",
   "Clear": "清除",
@@ -73,7 +72,6 @@
   "Change": "找零",
   "Retry broadcast": "重试广播",
   "Payment": "付款",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "网络： Pepecoin {network}\n收款人： {address}\n金额： {amount} PEP\n费用： {fee} PEP",
   "Confirm payment": "确认付款",
   "Checking inputs and fee…": "检查输入和费用……",
   "Complete the previous payment first.": "先完成之前的付款。",
@@ -88,7 +86,6 @@
   "Sign…": "签名…",
   "Save for the next cosigner": "为下一个联署人保存",
   "Broadcast the signed transaction?": "广播签名交易？",
-  "\nFee: {fee} PEP": "\n费用： {fee} PEP",
   "Signing transaction…": "正在签名交易...",
   "Transaction broadcast": "交易广播",
   "Broadcasting transaction to PEP {network}…": "向 PEP {network} 广播交易……",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "服务器返回另一个帐户的数据。",
   "The address returned by the server does not match the wallet address.": "服务器返回的地址与钱包地址不匹配。",
   "The transaction history belongs to a different account.": "交易记录属于不同的账户。",
-  "The minimum amount is 0.01 PEP.": "最小金额为 0.01 PEP 。",
   "Insufficient confirmed PEP to cover the amount and fee.": "确认的 PEP 不足以支付金额和费用。",
   "The previous transaction failed verification.": "上一笔交易验证失败。",
   "The input amount or owner does not match.": "输入的金额或所有者不匹配。",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "设备地址与导出的密钥不匹配。",
   "The connected Ledger belongs to another wallet.": "连接的 Ledger 属于另一个钱包。",
   "New version: {version}": "新版本：{version}",
-  "Frozen": "已冻结"
+  "Frozen": "已冻结",
+  "Add recipient": "添加收款人",
+  "Remove recipient": "移除收款人",
+  "Enter between 1 and 100 recipients.": "请输入1至100位收款人。"
 }

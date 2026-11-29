@@ -41,7 +41,6 @@
   "About Qt": "Về Qt",
   "Pepecoin {network} address": "Địa chỉ Pepecoin {network}",
   "Recipient": "Trả cho.",
-  "Amount": "số tiền",
   "Max": "tối đa",
   "Pay…": "Trả…",
   "Clear": "Xoá",
@@ -73,7 +72,6 @@
   "Change": "Thay đổi",
   "Retry broadcast": "Thử lại phát sóng",
   "Payment": "Thanh toán",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Mạng: Pepecoin {network}\nNgười nhận: {address}\nSố tiền: {amount} PEP\nPhí: {fee} PEP",
   "Confirm payment": "Xác nhận thanh toán",
   "Checking inputs and fee…": "Kiểm tra đầu vào và phí…",
   "Complete the previous payment first.": "Hoàn thành khoản thanh toán trước đó.",
@@ -88,7 +86,6 @@
   "Sign…": "Ký…",
   "Save for the next cosigner": "Lưu lại cho cosigner tiếp theo",
   "Broadcast the signed transaction?": "Phát sóng giao dịch đã ký?",
-  "\nFee: {fee} PEP": "\nPhí: {fee} PEP",
   "Signing transaction…": "Ký giao dịch…",
   "Transaction broadcast": "Phát sóng giao dịch",
   "Broadcasting transaction to PEP {network}…": "Truyền phát giao dịch tới PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Máy chủ trả về dữ liệu cho tài khoản khác.",
   "The address returned by the server does not match the wallet address.": "Địa chỉ được máy chủ trả về không khớp với địa chỉ ví.",
   "The transaction history belongs to a different account.": "Lịch sử giao dịch thuộc về một tài khoản khác.",
-  "The minimum amount is 0.01 PEP.": "Số tiền tối thiểu là 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP được xác nhận không đủ để thanh toán số tiền và phí.",
   "The previous transaction failed verification.": "Giao dịch trước đó không được xác minh.",
   "The input amount or owner does not match.": "Số tiền đầu vào hoặc chủ sở hữu không khớp.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Địa chỉ thiết bị không khớp với khóa đã xuất.",
   "The connected Ledger belongs to another wallet.": "Ledger được kết nối thuộc về một ví khác.",
   "New version: {version}": "Phiên bản mới: {version}",
-  "Frozen": "Đã đóng băng"
+  "Frozen": "Đã đóng băng",
+  "Add recipient": "Thêm người nhận",
+  "Remove recipient": "Xóa người nhận",
+  "Enter between 1 and 100 recipients.": "Nhập từ 1 đến 100 người nhận."
 }

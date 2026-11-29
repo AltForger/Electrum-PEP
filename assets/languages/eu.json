@@ -41,7 +41,6 @@
   "About Qt": "Qt buruz",
   "Pepecoin {network} address": "Pepecoin {network} helbidea",
   "Recipient": "Hartzailea",
-  "Amount": "Zenbatekoa",
   "Max": "Gehienez",
   "Pay…": "Ordaindu...",
   "Clear": "Garbi",
@@ -73,7 +72,6 @@
   "Change": "Aldaketa",
   "Retry broadcast": "Saiatu berriro igortzen",
   "Payment": "Ordainketa",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Sarea: Pepecoin {network}\nHartzailea: {address}\nZenbatekoa: {amount} PEP\nTasa: {fee} PEP",
   "Confirm payment": "Ordainketa berretsi",
   "Checking inputs and fee…": "Sarrerak eta kuota egiaztatzen...",
   "Complete the previous payment first.": "Bete lehenik aurreko ordainketa.",
@@ -88,7 +86,6 @@
   "Sign…": "Sinatu...",
   "Save for the next cosigner": "Gorde hurrengo kosinatzailerako",
   "Broadcast the signed transaction?": "Sinatutako transakzioa igorri?",
-  "\nFee: {fee} PEP": "\nTasa: {fee} PEP",
   "Signing transaction…": "Transakzioa sinatzen…",
   "Transaction broadcast": "Transakzio-emisioa",
   "Broadcasting transaction to PEP {network}…": "Transakzioa PEP {network} -ra igortzen...",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Zerbitzariak beste kontu baterako datuak itzuli ditu.",
   "The address returned by the server does not match the wallet address.": "Zerbitzariak itzultzen duen helbidea ez dator bat diru-zorroaren helbidearekin.",
   "The transaction history belongs to a different account.": "Transakzioen historia beste kontu batekoa da.",
-  "The minimum amount is 0.01 PEP.": "Gutxieneko zenbatekoa 0.01 PEP da.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Ez da nahikoa baieztatu PEP zenbatekoa eta kuota estaltzeko.",
   "The previous transaction failed verification.": "Aurreko transakzioak huts egin du egiaztatzen.",
   "The input amount or owner does not match.": "Sarrerako zenbatekoa edo jabea ez dator bat.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Gailuaren helbidea ez dator bat esportatutako gakoarekin.",
   "The connected Ledger belongs to another wallet.": "Konektatutako Ledger beste zorro batena da.",
   "New version: {version}": "Bertsio berria: {version}",
-  "Frozen": "Izoztuta"
+  "Frozen": "Izoztuta",
+  "Add recipient": "Gehitu hartzailea",
+  "Remove recipient": "Kendu hartzailea",
+  "Enter between 1 and 100 recipients.": "Sartu 1 eta 100 hartzaile artean."
 }

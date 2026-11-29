@@ -41,7 +41,6 @@
   "About Qt": "אודות Qt",
   "Pepecoin {network} address": "כתובת Pepecoin {network}",
   "Recipient": "לשלם ל-",
-  "Amount": "סכום",
   "Max": "מירבי",
   "Pay…": "שלם…",
   "Clear": "ניקוי",
@@ -73,7 +72,6 @@
   "Change": "עודף",
   "Retry broadcast": "נסה שוב לשדר",
   "Payment": "תשלום",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "רשת: Pepecoin {network}\nנמען: {address}\nסכום: {amount} PEP\nעמלה: {fee} PEP",
   "Confirm payment": "אשר תשלום",
   "Checking inputs and fee…": "בדיקת תשומות ועמלות...",
   "Complete the previous payment first.": "השלם תחילה את התשלום הקודם.",
@@ -88,7 +86,6 @@
   "Sign…": "חתום…",
   "Save for the next cosigner": "שמור למעצב הבא",
   "Broadcast the signed transaction?": "לשדר את העסקה החתומה?",
-  "\nFee: {fee} PEP": "\nעמלה: {fee} PEP",
   "Signing transaction…": "חותם עסקה...",
   "Transaction broadcast": "שידור עסקה",
   "Broadcasting transaction to PEP {network}…": "שידור עסקה ל- PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "השרת החזיר נתונים עבור חשבון אחר.",
   "The address returned by the server does not match the wallet address.": "הכתובת המוחזרת על ידי השרת אינה תואמת לכתובת הארנק.",
   "The transaction history belongs to a different account.": "היסטוריית העסקאות שייכת לחשבון אחר.",
-  "The minimum amount is 0.01 PEP.": "הסכום המינימלי הוא 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "אין מספיק אישור PEP לכיסוי הסכום והעמלה.",
   "The previous transaction failed verification.": "האימות של העסקה הקודמת נכשל.",
   "The input amount or owner does not match.": "כמות הקלט או הבעלים אינם תואמים.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "כתובת המכשיר אינה תואמת למפתח המיוצא.",
   "The connected Ledger belongs to another wallet.": "ה- Ledger המחובר שייך לארנק אחר.",
   "New version: {version}": "גרסה חדשה: {version}",
-  "Frozen": "מוקפא"
+  "Frozen": "מוקפא",
+  "Add recipient": "הוספת נמען",
+  "Remove recipient": "הסרת נמען",
+  "Enter between 1 and 100 recipients.": "יש להזין בין 1 ל־100 נמענים."
 }

@@ -41,7 +41,6 @@
   "About Qt": "Om Qt",
   "Pepecoin {network} address": "Pepecoin {network} adress",
   "Recipient": "Betala till",
-  "Amount": "Belopp",
   "Max": "Max",
   "Pay…": "Betala…",
   "Clear": "Rensa",
@@ -73,7 +72,6 @@
   "Change": "Redigera",
   "Retry broadcast": "Försök att sända igen",
   "Payment": "Betalning",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Nätverk: Pepecoin {network}\nMottagare: {address}\nBelopp: {amount} PEP\nAvgift: {fee} PEP",
   "Confirm payment": "Bekräfta betalning",
   "Checking inputs and fee…": "Kontrollerar ingångar och avgifter...",
   "Complete the previous payment first.": "Slutför den tidigare betalningen först.",
@@ -88,7 +86,6 @@
   "Sign…": "Signera...",
   "Save for the next cosigner": "Spara till nästa cosigner",
   "Broadcast the signed transaction?": "Sända den undertecknade transaktionen?",
-  "\nFee: {fee} PEP": "\nAvgift: {fee} PEP",
   "Signing transaction…": "Signerar transaktion …",
   "Transaction broadcast": "Transaktionssändning",
   "Broadcasting transaction to PEP {network}…": "Sänder transaktion till PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Servern returnerade data för ett annat konto.",
   "The address returned by the server does not match the wallet address.": "Adressen som returneras av servern matchar inte plånboksadressen.",
   "The transaction history belongs to a different account.": "Transaktionshistoriken tillhör ett annat konto.",
-  "The minimum amount is 0.01 PEP.": "Minsta belopp är 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Otillräckligt bekräftad PEP för att täcka belopp och avgift.",
   "The previous transaction failed verification.": "Den tidigare transaktionen misslyckades med verifieringen.",
   "The input amount or owner does not match.": "Inmatat belopp eller ägare stämmer inte överens.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Enhetsadressen matchar inte den exporterade nyckeln.",
   "The connected Ledger belongs to another wallet.": "Den anslutna Ledger tillhör en annan plånbok.",
   "New version: {version}": "Ny version: {version}",
-  "Frozen": "Fryst"
+  "Frozen": "Fryst",
+  "Add recipient": "Lägg till mottagare",
+  "Remove recipient": "Ta bort mottagare",
+  "Enter between 1 and 100 recipients.": "Ange mellan 1 och 100 mottagare."
 }

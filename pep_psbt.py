@@ -16,9 +16,10 @@ def push(data):
     return b"\x4d" + n.to_bytes(2, "little") + data
 
 
-def proposal(wallet, selected, parents, dest, amount, change, change_index):
+def proposal(wallet, selected, parents, recipients, change, change_index):
     from desktop_wallet import destination_script
-    outs = [TransactionOutput(amount, script.Script(destination_script(dest, wallet.network)))]
+    outs = [TransactionOutput(amount, script.Script(destination_script(dest, wallet.network)))
+            for dest, amount in recipients]
     if change:
         addr = wallet.change_address(change_index)
         outs.append(TransactionOutput(change, script.Script(destination_script(addr, wallet.network))))
@@ -115,5 +116,9 @@ def sign(wallet, p):
             tx.vin[i].script_sig = script.Script(push(sig) + push(pub.sec()))
     if not complete:
         return {"psbt":p.to_base64()}
+    # Imported PSBTs do not carry a trusted distinction between change and
+    # recipients. Keep all outputs for an accurate retry-broadcast review.
     return {"network":wallet.network, "hex":tx.to_string(),"txid":tx.txid().hex(),
-            "fee":fee,"amount":outputs[0][1],"address":outputs[0][0]}
+            "fee":fee,"amount":sum(value for _,value in outputs),
+            "address":", ".join(addr for addr,_ in outputs),
+            "outputs":[{"address":addr,"amount":value} for addr,value in outputs]}

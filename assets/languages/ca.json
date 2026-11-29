@@ -41,7 +41,6 @@
   "About Qt": "Sobre Qt",
   "Pepecoin {network} address": "Pepecoin Adreça {network}",
   "Recipient": "Destinatari",
-  "Amount": "Import",
   "Max": "Màx",
   "Pay…": "Pagar...",
   "Clear": "Clar",
@@ -73,7 +72,6 @@
   "Change": "Canvi",
   "Retry broadcast": "Torna a provar l'emissió",
   "Payment": "Pagament",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Xarxa: Pepecoin {network}\nDestinatari: {address}\nImport: {amount} PEP\nTarifa: {fee} PEP",
   "Confirm payment": "Confirmar el pagament",
   "Checking inputs and fee…": "Comprovant les entrades i la tarifa...",
   "Complete the previous payment first.": "Completeu primer el pagament anterior.",
@@ -88,7 +86,6 @@
   "Sign…": "Signar...",
   "Save for the next cosigner": "Guardar per al proper cosignatari",
   "Broadcast the signed transaction?": "Emetre la transacció signada?",
-  "\nFee: {fee} PEP": "\nTaxa: {fee} PEP",
   "Signing transaction…": "S'està signant la transacció...",
   "Transaction broadcast": "Transacció transaccional",
   "Broadcasting transaction to PEP {network}…": "Transacció de transmissió a PEP {network}...",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "El servidor ha retornat dades d'un altre compte.",
   "The address returned by the server does not match the wallet address.": "L'adreça que retorna el servidor no coincideix amb l'adreça de la cartera.",
   "The transaction history belongs to a different account.": "L'historial de transaccions pertany a un compte diferent.",
-  "The minimum amount is 0.01 PEP.": "L'import mínim és 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP confirmat insuficient per cobrir l'import i la quota.",
   "The previous transaction failed verification.": "La transacció anterior ha fallat en la verificació.",
   "The input amount or owner does not match.": "L'import introduït o el propietari no coincideix.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "L'adreça del dispositiu no coincideix amb la clau exportada.",
   "The connected Ledger belongs to another wallet.": "El Ledger connectat pertany a una altra cartera.",
   "New version: {version}": "Versió nova: {version}",
-  "Frozen": "Congelada"
+  "Frozen": "Congelada",
+  "Add recipient": "Afegeix un destinatari",
+  "Remove recipient": "Elimina el destinatari",
+  "Enter between 1 and 100 recipients.": "Introduïu entre 1 i 100 destinataris."
 }

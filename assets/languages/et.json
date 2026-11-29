@@ -41,7 +41,6 @@
   "About Qt": "Umbes Qt",
   "Pepecoin {network} address": "Pepecoin {network} aadress",
   "Recipient": "Saaja",
-  "Amount": "Summa",
   "Max": "Maks",
   "Pay…": "Maksa…",
   "Clear": "Selge",
@@ -73,7 +72,6 @@
   "Change": "Muuda",
   "Retry broadcast": "Proovi saadet uuesti",
   "Payment": "Makse",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Võrk: Pepecoin {network}\nSaaja: {address}\nKogus: {amount} PEP\nTasu: {fee} PEP",
   "Confirm payment": "Kinnitage makse",
   "Checking inputs and fee…": "Sisendite ja tasu kontrollimine…",
   "Complete the previous payment first.": "Esmalt soorita eelmine makse.",
@@ -88,7 +86,6 @@
   "Sign…": "Märk…",
   "Save for the next cosigner": "Salvestage järgmisele kaasaandjale",
   "Broadcast the signed transaction?": "Kas edastada allkirjastatud tehing?",
-  "\nFee: {fee} PEP": "\nTasu: {fee} PEP",
   "Signing transaction…": "Tehingu allkirjastamine…",
   "Transaction broadcast": "Tehingu saade",
   "Broadcasting transaction to PEP {network}…": "Edastustehing numbrile PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Server tagastas teise konto andmed.",
   "The address returned by the server does not match the wallet address.": "Serveri tagastatud aadress ei ühti rahakoti aadressiga.",
   "The transaction history belongs to a different account.": "Tehingute ajalugu kuulub teisele kontole.",
-  "The minimum amount is 0.01 PEP.": "Minimaalne summa on 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Ebapiisav kinnitatud PEP summa ja tasu katmiseks.",
   "The previous transaction failed verification.": "Eelmise tehingu kinnitamine ebaõnnestus.",
   "The input amount or owner does not match.": "Sisendsumma või omanik ei ühti.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Seadme aadress ei ühti eksporditud võtmega.",
   "The connected Ledger belongs to another wallet.": "Ühendatud Ledger kuulub teise rahakotti.",
   "New version: {version}": "Uus versioon: {version}",
-  "Frozen": "Külmutatud"
+  "Frozen": "Külmutatud",
+  "Add recipient": "Lisa saaja",
+  "Remove recipient": "Eemalda saaja",
+  "Enter between 1 and 100 recipients.": "Sisestage 1 kuni 100 saajat."
 }

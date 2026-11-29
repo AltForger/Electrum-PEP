@@ -41,7 +41,6 @@
   "About Qt": "சுமார் Qt",
   "Pepecoin {network} address": "Pepecoin {network} முகவரி",
   "Recipient": "பெறுநர்",
-  "Amount": "தொகை",
   "Max": "அதிகபட்சம்",
   "Pay…": "செலுத்து…",
   "Clear": "அழி",
@@ -73,7 +72,6 @@
   "Change": "மாற்றம்",
   "Retry broadcast": "ஒளிபரப்பை மீண்டும் முயற்சிக்கவும்",
   "Payment": "பணம் செலுத்துதல்",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "நெட்வொர்க்: Pepecoin {network}\nபெறுநர்: {address}\nதொகை: {amount} PEP\nகட்டணம்: {fee} PEP",
   "Confirm payment": "கட்டணத்தை உறுதிப்படுத்தவும்",
   "Checking inputs and fee…": "உள்ளீடுகள் மற்றும் கட்டணத்தைச் சரிபார்க்கிறது…",
   "Complete the previous payment first.": "முந்தைய கட்டணத்தை முதலில் முடிக்கவும்.",
@@ -88,7 +86,6 @@
   "Sign…": "கையெழுத்து…",
   "Save for the next cosigner": "அடுத்த cosigner க்காக சேமிக்கவும்",
   "Broadcast the signed transaction?": "கையொப்பமிடப்பட்ட பரிவர்த்தனையை ஒளிபரப்பவா?",
-  "\nFee: {fee} PEP": "\nகட்டணம்: {fee} PEP",
   "Signing transaction…": "பரிவர்த்தனை கையொப்பமிடுகிறது…",
   "Transaction broadcast": "பரிவர்த்தனை ஒளிபரப்பு",
   "Broadcasting transaction to PEP {network}…": "PEP {network} க்கு பரிவர்த்தனையை ஒளிபரப்புகிறது …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "சேவையகம் மற்றொரு கணக்கிற்கான தரவை வழங்கியது.",
   "The address returned by the server does not match the wallet address.": "சேவையகம் வழங்கிய முகவரி பணப்பையின் முகவரியுடன் பொருந்தவில்லை.",
   "The transaction history belongs to a different account.": "பரிவர்த்தனை வரலாறு வேறொரு கணக்கிற்கு சொந்தமானது.",
-  "The minimum amount is 0.01 PEP.": "குறைந்தபட்ச தொகை 0.01 PEP ஆகும்.",
   "Insufficient confirmed PEP to cover the amount and fee.": "தொகை மற்றும் கட்டணத்தை ஈடுசெய்ய போதுமான உறுதிப்படுத்தப்பட்ட PEP இல்லை.",
   "The previous transaction failed verification.": "முந்தைய பரிவர்த்தனை சரிபார்ப்பில் தோல்வியடைந்தது.",
   "The input amount or owner does not match.": "உள்ளீடு தொகை அல்லது உரிமையாளர் பொருந்தவில்லை.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "சாதன முகவரி ஏற்றுமதி செய்யப்பட்ட விசையுடன் பொருந்தவில்லை.",
   "The connected Ledger belongs to another wallet.": "இணைக்கப்பட்ட Ledger மற்றொரு பணப்பையைச் சேர்ந்தது.",
   "New version: {version}": "புதிய பதிப்பு: {version}",
-  "Frozen": "முடக்கப்பட்டது"
+  "Frozen": "முடக்கப்பட்டது",
+  "Add recipient": "பெறுநரைச் சேர்",
+  "Remove recipient": "பெறுநரை நீக்கு",
+  "Enter between 1 and 100 recipients.": "1 முதல் 100 பெறுநர்களை உள்ளிடவும்."
 }

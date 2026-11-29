@@ -41,7 +41,6 @@
   "About Qt": "Despre Qt",
   "Pepecoin {network} address": "Pepecoin {network} adresa",
   "Recipient": "Plătește către",
-  "Amount": "Sumă",
   "Max": "Maxim",
   "Pay…": "Plătește...",
   "Clear": "Eliminã",
@@ -73,7 +72,6 @@
   "Change": "Schimbare",
   "Retry broadcast": "Reîncercați difuzarea",
   "Payment": "Plata",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Rețea: Pepecoin {network}\nDestinatar: {address}\nSumă: {amount} PEP\nTaxă: {fee} PEP",
   "Confirm payment": "Confirmați plata",
   "Checking inputs and fee…": "Verificarea intrărilor și a taxei...",
   "Complete the previous payment first.": "Completați mai întâi plata anterioară.",
@@ -88,7 +86,6 @@
   "Sign…": "Semnează…",
   "Save for the next cosigner": "Păstrează pentru următorul cosemnatar",
   "Broadcast the signed transaction?": "Difuzați tranzacția semnată?",
-  "\nFee: {fee} PEP": "\nTaxa: {fee} PEP",
   "Signing transaction…": "Se semnează tranzacția...",
   "Transaction broadcast": "Difuzare tranzacție",
   "Broadcasting transaction to PEP {network}…": "Se difuzează tranzacție către PEP {network}...",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Serverul a returnat date pentru alt cont.",
   "The address returned by the server does not match the wallet address.": "Adresa returnată de server nu se potrivește cu adresa portofel.",
   "The transaction history belongs to a different account.": "Istoricul tranzacțiilor aparține unui cont diferit.",
-  "The minimum amount is 0.01 PEP.": "Suma minimă este 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "PEP confirmat insuficient pentru a acoperi suma și taxa.",
   "The previous transaction failed verification.": "Tranzacția anterioară nu a reușit verificarea.",
   "The input amount or owner does not match.": "Suma introdusă sau proprietarul nu se potrivește.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Adresa dispozitivului nu se potrivește cu cheia exportată.",
   "The connected Ledger belongs to another wallet.": "Ledger conectat aparține altui portofel.",
   "New version: {version}": "Versiune nouă: {version}",
-  "Frozen": "Înghețată"
+  "Frozen": "Înghețată",
+  "Add recipient": "Adaugă destinatar",
+  "Remove recipient": "Elimină destinatarul",
+  "Enter between 1 and 100 recipients.": "Introduceți între 1 și 100 de destinatari."
 }

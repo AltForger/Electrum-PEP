@@ -41,7 +41,6 @@
   "About Qt": "О Qt",
   "Pepecoin {network} address": "Адрес Pepecoin {network}",
   "Recipient": "Получатель",
-  "Amount": "Сумма",
   "Max": "Макс.",
   "Pay…": "Оплатить…",
   "Clear": "Очистить",
@@ -73,7 +72,6 @@
   "Change": "Сдача",
   "Retry broadcast": "Повторить передачу",
   "Payment": "Перевод",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Сеть: Pepecoin {network}\nПолучатель: {address}\nСумма: {amount} PEP\nКомиссия: {fee} PEP",
   "Confirm payment": "Подтвердить перевод",
   "Checking inputs and fee…": "Проверка входов и комиссии…",
   "Complete the previous payment first.": "Сначала завершите предыдущий перевод.",
@@ -88,7 +86,6 @@
   "Sign…": "Подписать…",
   "Save for the next cosigner": "Передать следующему участнику",
   "Broadcast the signed transaction?": "Отправить подписанную транзакцию?",
-  "\nFee: {fee} PEP": "\nКомиссия: {fee} PEP",
   "Signing transaction…": "Подпись транзакции…",
   "Transaction broadcast": "Перевод передан",
   "Broadcasting transaction to PEP {network}…": "Передача транзакции в PEP {network}…",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Сервер вернул данные другого счёта.",
   "The address returned by the server does not match the wallet address.": "Адрес сервера не совпал с адресом кошелька.",
   "The transaction history belongs to a different account.": "Счёт истории не совпал.",
-  "The minimum amount is 0.01 PEP.": "Минимальная сумма — 0,01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Недостаточно подтверждённых PEP с учётом комиссии.",
   "The previous transaction failed verification.": "Предыдущая транзакция не прошла проверку.",
   "The input amount or owner does not match.": "Сумма или владелец входа не совпали.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Адрес устройства не соответствует экспортированному ключу.",
   "The connected Ledger belongs to another wallet.": "Подключён Ledger другого кошелька.",
   "New version: {version}": "Новая версия: {version}",
-  "Frozen": "Заморожено"
+  "Frozen": "Заморожено",
+  "Add recipient": "Добавить получателя",
+  "Remove recipient": "Удалить получателя",
+  "Enter between 1 and 100 recipients.": "Укажите от 1 до 100 получателей."
 }

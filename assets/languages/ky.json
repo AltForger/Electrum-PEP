@@ -41,7 +41,6 @@
   "About Qt": "Qt жөнүндө",
   "Pepecoin {network} address": "Pepecoin {network} дареги",
   "Recipient": "Алуучу",
-  "Amount": "Сумма",
   "Max": "Макс",
   "Pay…": "Төлөө…",
   "Clear": "Тазалоо",
@@ -73,7 +72,6 @@
   "Change": "Өзгөртүү",
   "Retry broadcast": "Берүүнү кайталап көрүңүз",
   "Payment": "Төлөм",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Тармак: Pepecoin {network}\nАлуучу: {address}\nСуммасы: {amount} PEP\nАлым: {fee} PEP",
   "Confirm payment": "Төлөмдү ырастоо",
   "Checking inputs and fee…": "Киргизүүлөрдү жана төлөмдү текшерүү…",
   "Complete the previous payment first.": "Адегенде мурунку төлөмдү бүтүрүңүз.",
@@ -88,7 +86,6 @@
   "Sign…": "Кол коюу…",
   "Save for the next cosigner": "Кийинки косингер үчүн сактаңыз",
   "Broadcast the signed transaction?": "Кол коюлган бүтүмдү эфирге берүү?",
-  "\nFee: {fee} PEP": "\nАлым: {fee} PEP",
   "Signing transaction…": "Транзакцияга кол коюу…",
   "Transaction broadcast": "Транзакцияны берүү",
   "Broadcasting transaction to PEP {network}…": "PEP {network} ге уктуруу транзакциясы...",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Сервер башка эсепке маалыматтарды кайтарды.",
   "The address returned by the server does not match the wallet address.": "Сервер кайтарган дарек капчыктын дарегине дал келбейт.",
   "The transaction history belongs to a different account.": "Транзакциянын тарыхы башка эсепке таандык.",
-  "The minimum amount is 0.01 PEP.": "Минималдуу сумма - 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Сумманы жана алымды жабуу үчүн тастыкталган PEP жетишсиз.",
   "The previous transaction failed verification.": "Мурунку транзакция текшерилбей калды.",
   "The input amount or owner does not match.": "Киргизилген сумма же ээси дал келбейт.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Түзмөктүн дареги экспорттолгон ачкычка дал келбейт.",
   "The connected Ledger belongs to another wallet.": "Туташкан Ledger башка капчыкка таандык.",
   "New version: {version}": "Жаңы версия: {version}",
-  "Frozen": "Тоңдурулган"
+  "Frozen": "Тоңдурулган",
+  "Add recipient": "Алуучуну кошуу",
+  "Remove recipient": "Алуучуну алып салуу",
+  "Enter between 1 and 100 recipients.": "1ден 100гө чейин алуучу киргизиңиз."
 }

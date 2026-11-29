@@ -41,7 +41,6 @@
   "About Qt": "Om Qt",
   "Pepecoin {network} address": "Pepecoin   {network}  adresse",
   "Recipient": "Betala til",
-  "Amount": "Utgjorde",
   "Max": "Maks",
   "Pay…": "Betal...",
   "Clear": "Fjern",
@@ -73,7 +72,6 @@
   "Change": "Vekslepengar",
   "Retry broadcast": "Prøv å senda på nytt",
   "Payment": "Betaling",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Nettverk:  Pepecoin   {network}  \n Mottakar:  {address}  \n Beløp:  {amount}   PEP  \n Avgift:  {fee}   PEP",
   "Confirm payment": "Stadfest betaling",
   "Checking inputs and fee…": "Kontrollerer inndata og gebyr...",
   "Complete the previous payment first.": "Fullfør den førre betalinga først.",
@@ -88,7 +86,6 @@
   "Sign…": "Sign...",
   "Save for the next cosigner": "Lagre for den neste medunderskrivaren",
   "Broadcast the signed transaction?": "Sende den signerte transaksjonen?",
-  "\nFee: {fee} PEP": "\nAvgift:  {fee}   PEP",
   "Signing transaction…": "Signerer transaksjon...",
   "Transaction broadcast": "Transaksjonssending",
   "Broadcasting transaction to PEP {network}…": "Kringkastingstransaksjon til  PEP   {network}  …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "Serveren returnerte data for ein annan konto.",
   "The address returned by the server does not match the wallet address.": "Adressa returnert av serveren samsvarer ikkje med lommebokadressa.",
   "The transaction history belongs to a different account.": "Transaksjonshistorikken tilhøyrer ein annan konto.",
-  "The minimum amount is 0.01 PEP.": "Minimumsbeløpet er  0.01   PEP .",
   "Insufficient confirmed PEP to cover the amount and fee.": "Utilstrekkeleg stadfesta  PEP  til å dekkja beløp og gebyr.",
   "The previous transaction failed verification.": "Den førre transaksjonen mislykkast i verifiseringa.",
   "The input amount or owner does not match.": "Inngåande beløp eller eigar stemmer ikkje overeins.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Einingsadressa samsvarer ikkje med den eksporterte nøkkelen.",
   "The connected Ledger belongs to another wallet.": "Den tilkopla  Ledger  tilhøyrar ei anna lommebok.",
   "New version: {version}": "Ny versjon: {version}",
-  "Frozen": "Frose"
+  "Frozen": "Frose",
+  "Add recipient": "Legg til mottakar",
+  "Remove recipient": "Fjern mottakar",
+  "Enter between 1 and 100 recipients.": "Oppgje mellom 1 og 100 mottakarar."
 }

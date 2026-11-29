@@ -41,7 +41,6 @@
   "About Qt": "Over Qt",
   "Pepecoin {network} address": "Pepecoin {network} -adres",
   "Recipient": "Betalen aan",
-  "Amount": "Bedrag",
   "Max": "Max",
   "Pay…": "Betalen...",
   "Clear": "Wissen",
@@ -73,7 +72,6 @@
   "Change": "Wisselgeld",
   "Retry broadcast": "Probeer opnieuw uit te zenden",
   "Payment": "Betaling",
-  "Network: Pepecoin {network}\nRecipient: {address}\nAmount: {amount} PEP\nFee: {fee} PEP": "Netwerk: Pepecoin {network}\nOntvanger: {address}\nBedrag: {amount} PEP\nVergoeding: {fee} PEP",
   "Confirm payment": "Bevestig betaling",
   "Checking inputs and fee…": "Invoer en vergoeding controleren…",
   "Complete the previous payment first.": "Voltooi eerst de vorige betaling.",
@@ -88,7 +86,6 @@
   "Sign…": "Ondertekenen…",
   "Save for the next cosigner": "Bewaar voor de volgende medeondertekenaar",
   "Broadcast the signed transaction?": "De ondertekende transactie uitzenden?",
-  "\nFee: {fee} PEP": "\nTarief: {fee} PEP",
   "Signing transaction…": "Transactie ondertekenen...",
   "Transaction broadcast": "Transactie-uitzending",
   "Broadcasting transaction to PEP {network}…": "Transactie uitzenden naar PEP {network} …",
@@ -217,7 +214,6 @@
   "The server returned data for another account.": "De server heeft gegevens voor een ander account geretourneerd.",
   "The address returned by the server does not match the wallet address.": "Het door de server geretourneerde adres komt niet overeen met het portemonnee-adres.",
   "The transaction history belongs to a different account.": "De transactiegeschiedenis hoort bij een andere rekening.",
-  "The minimum amount is 0.01 PEP.": "Het minimumbedrag is 0.01 PEP.",
   "Insufficient confirmed PEP to cover the amount and fee.": "Onvoldoende bevestigde PEP om het bedrag en de vergoeding te dekken.",
   "The previous transaction failed verification.": "De verificatie van de vorige transactie is mislukt.",
   "The input amount or owner does not match.": "Het ingevoerde bedrag of de eigenaar komt niet overeen.",
@@ -257,5 +253,8 @@
   "The device address does not match the exported key.": "Het apparaatadres komt niet overeen met de geëxporteerde sleutel.",
   "The connected Ledger belongs to another wallet.": "De aangesloten Ledger hoort bij een andere portemonnee.",
   "New version: {version}": "Nieuwe versie: {version}",
-  "Frozen": "Bevroren"
+  "Frozen": "Bevroren",
+  "Add recipient": "Ontvanger toevoegen",
+  "Remove recipient": "Ontvanger verwijderen",
+  "Enter between 1 and 100 recipients.": "Voer 1 tot 100 ontvangers in."
 }
