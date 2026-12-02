@@ -48,3 +48,5 @@ The build fetches the pinned libsecp256k1 sources and verifies their SHA-256 bef
 The AltForge application code is licensed under the [MIT License](LICENSE). The Windows distribution includes GPLv3 PyQt6 and other third-party components. The combined distribution is provided under GPLv3, with each component retaining its own license. See [dependency sources and versions](DEPENDENCIES.md) and the [license texts](licenses/).
 
 Interface translations include strings from the Electrum 4.8.4 locale catalogs and machine-assisted translations for wallet-specific terms. Corrections to individual languages are welcome.
+
+Updated documentation
